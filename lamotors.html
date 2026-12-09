@@ -137,31 +137,52 @@
             gap: 12px;
             text-decoration: none;
             color: var(--white);
+            min-width: 0;
         }
 
         .nav-brand img {
             height: 44px;
             width: auto;
             display: block;
+            flex-shrink: 0;
             filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.7));
         }
 
-        .nav-location-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 4px 10px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--border);
+        .nav-brand-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+
+        .nav-brand-code {
+            font-family: var(--font-heading);
+            font-size: 0.96rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .nav-brand-motto {
             font-size: 0.72rem;
-            font-weight: 600;
+            font-weight: 500;
+            letter-spacing: 0.04em;
             color: var(--gray-light);
-            letter-spacing: 0.03em;
-            white-space: normal;
-            text-align: center;
-            line-height: 1.25;
-            max-width: 100%;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
         }
 
         .live-dot {
@@ -272,12 +293,12 @@
         }
 
         /* ---------------------------------------------------------------------
-           2. HERO & CINEMATIC 180-FRAME SCROLLYTELLING STAGE
+           2. HERO & CINEMATIC 280-FRAME SCROLLYTELLING STAGE
            --------------------------------------------------------------------- */
         .scrolly-wrapper {
             position: relative;
             width: 100%;
-            height: 580vh; /* Generous smooth scrubbing travel */
+            height: 740vh; /* Generous smooth scrubbing travel across 280 frames */
             background: var(--bg);
         }
 
@@ -312,15 +333,14 @@
             transition: opacity 0.4s ease;
         }
 
-        /* Cinematic Dark Vignette Overlays for crisp text legibility */
+        /* Subtle Cinema Edge Vignette — keeps center 88% bright & pure 3D */
         .scrolly-vignette {
             position: absolute;
             inset: 0;
             z-index: 2;
             pointer-events: none;
             background:
-                linear-gradient(180deg, rgba(6, 6, 9, 0.72) 0%, rgba(6, 6, 9, 0.08) 18%, rgba(6, 6, 9, 0.04) 68%, rgba(6, 6, 9, 0.88) 100%),
-                radial-gradient(circle at center, transparent 42%, rgba(6, 6, 9, 0.55) 100%);
+                linear-gradient(180deg, rgba(6, 6, 9, 0.42) 0%, transparent 14%, transparent 82%, rgba(6, 6, 9, 0.72) 100%);
         }
 
         /* Subtle Top Frame Preload Bar */
@@ -349,106 +369,37 @@
             pointer-events: none;
         }
 
-        /* Floating HUD Story Beats inside Sticky Stage */
-        .story-beats-layer {
+        /* Ultra-Minimal Micro-Caption Pill above HUD (No large overlays!) */
+        .micro-caption-wrap {
             position: absolute;
-            inset: 0;
-            z-index: 4;
+            left: 50%;
+            bottom: 84px;
+            transform: translateX(-50%);
+            width: min(1192px, calc(100% - 32px));
+            z-index: 6;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
             pointer-events: none;
         }
 
-        .story-beat {
-            position: absolute;
-            max-width: 460px;
-            padding: 22px 24px;
-            border-radius: var(--radius-md);
-            background: rgba(10, 10, 15, 0.78);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-left: 3px solid var(--red);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75);
-            opacity: 0;
-            transform: translateY(22px) scale(0.98);
-            transition: opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1), transform 0.42s cubic-bezier(0.16, 1, 0.3, 1);
-            pointer-events: none;
-        }
-
-        .story-beat.active {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-            pointer-events: auto;
-        }
-
-        .beat-pos-left {
-            left: max(24px, calc((100vw - 1240px) / 2 + 24px));
-            bottom: 108px;
-        }
-
-        .beat-pos-right {
-            right: max(24px, calc((100vw - 1240px) / 2 + 24px));
-            bottom: 108px;
-        }
-
-        .beat-pos-topleft {
-            left: max(24px, calc((100vw - 1240px) / 2 + 24px));
-            top: 96px;
-        }
-
-        .beat-tag {
+        .micro-caption-pill {
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: rgba(8, 8, 12, 0.62);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             font-family: var(--font-heading);
             font-size: 0.78rem;
             font-weight: 700;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--red-light);
-            margin-bottom: 6px;
-        }
-
-        .beat-title {
-            font-family: var(--font-heading);
-            font-size: clamp(1.45rem, 2.5vw, 2.05rem);
-            font-weight: 800;
-            line-height: 1.08;
-            text-transform: uppercase;
-            letter-spacing: 0.02em;
-            color: var(--white);
-            margin-bottom: 8px;
-        }
-
-        .beat-desc {
-            font-size: 0.9rem;
             color: var(--gray-light);
-            line-height: 1.5;
-            margin-bottom: 12px;
-        }
-
-        .beat-price-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 12px;
-            border-radius: 8px;
-            background: rgba(227, 30, 36, 0.16);
-            border: 1px solid var(--border-red);
-            font-family: var(--font-heading);
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--white);
-        }
-
-        .beat-price-chip strong {
-            color: #ffb74d;
-        }
-
-        .beat-actions-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
         }
 
         /* Scrollytelling Bottom Cinema Control Deck */
@@ -1314,9 +1265,16 @@
             .container {
                 padding: 0 16px;
             }
-            .nav-links,
-            .nav-location-pill {
+            .nav-links {
                 display: none;
+            }
+            .nav-brand-motto {
+                font-size: 0.65rem;
+            }
+            @media (max-width: 440px) {
+                .nav-brand-motto {
+                    display: none;
+                }
             }
             .nav-actions .btn-whatsapp {
                 padding: 8px 12px;
@@ -1351,22 +1309,15 @@
 
             /* Mobile Portrait Scrollytelling Optimization */
             .scrolly-wrapper {
-                height: 520vh;
+                height: 640vh;
             }
-            .story-beat {
-                left: 12px !important;
-                right: 12px !important;
-                top: auto !important;
-                bottom: 112px !important;
-                max-width: none;
-                padding: 14px 15px;
+            .micro-caption-wrap {
+                width: calc(100% - 20px);
+                bottom: 108px;
             }
-            .beat-title {
-                font-size: 1.28rem;
-            }
-            .beat-desc {
-                font-size: 0.82rem;
-                margin-bottom: 8px;
+            .micro-caption-pill {
+                font-size: 0.72rem;
+                padding: 4px 10px;
             }
             .cinema-hud {
                 width: calc(100% - 20px);
@@ -1483,10 +1434,10 @@
     <header class="navbar" id="navbar">
         <div class="container nav-inner">
             <a href="#top" class="nav-brand">
-                <img src="lamotors/assets/la_motors_logo.png" alt="LA Motors Logo">
-                <span class="nav-location-pill">
-                    <span class="live-dot"></span>
-                    Raum Landshut · Termine nach Absprache
+                <img src="lamotors/assets/la_motors_logo.png" alt="LA_MOTORS Logo">
+                <span class="nav-brand-copy">
+                    <span class="nav-brand-code">LA_MOTORS</span>
+                    <span class="nav-brand-motto">Dein Fahrzeug. Unsere Leidenschaft.</span>
                 </span>
             </a>
 
@@ -1513,9 +1464,10 @@
     </header>
 
     <!-- =====================================================================
-         1. SCROLLYTELLING CINEMA STAGE (180 RAYTRACED BLENDER FRAMES)
+         1. SCROLLYTELLING CINEMA STAGE (280 RAYTRACED BLENDER FRAMES)
          ===================================================================== -->
     <main id="top">
+        <h1 class="sr-only">LA_MOTORS — Dein Fahrzeug. Unsere Leidenschaft.</h1>
         <section class="scrolly-wrapper" id="scrollytelling" aria-label="Interaktive BMW E91 Werkstatt-Tour">
             <div class="scrolly-sticky">
                 <img src="lamotors/assets/frames/f_0001.webp" alt="LA Motors BMW E91 Werkstatt" class="scrolly-poster" id="scrollyPoster">
@@ -1525,7 +1477,7 @@
                 <!-- Scroll Prompt Indicator -->
                 <div class="scroll-cue" id="scrollCue">
                     <span class="scroll-wheel-anim"></span>
-                    <span>Scrollen zum Starten – oder unten auf Play drücken</span>
+                    <span>Scrollen oder Play drücken</span>
                 </div>
 
                 <!-- Preloader Status Badge -->
@@ -1534,86 +1486,12 @@
                     <span id="loaderText">Lade 3D-Werkstatt...</span>
                 </div>
 
-                <!-- 5 Synchronized Scrollytelling Beats -->
-                <div class="story-beats-layer">
-                    <!-- Beat 1: Werkstatt Intro (Frames 1-34) -->
-                    <article class="story-beat beat-pos-left active" data-start="0.00" data-end="0.19">
-                        <div class="beat-tag">
-                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                            01 · Willkommen bei LA Motors
-                        </div>
-                        <h1 class="beat-title">Dein Fahrzeug. Unsere Leidenschaft.</h1>
-                        <p class="beat-desc">
-                            Automotive Service &amp; Diagnostics im <strong>Raum Landshut</strong>. Persönliche Betreuung durch einen gelernten Kfz-Mechatroniker — vom präzisen Service bis zu größeren Reparaturen nach Absprache.
-                        </p>
-                        <div class="beat-price-chip">
-                            <span>Eröffnungsangebot:</span>
-                            <strong>Ölwechsel (Arbeit) 29 €</strong>
-                        </div>
-                        <div class="beat-actions-row">
-                            <a href="#preisliste" class="btn btn-red" style="padding:8px 14px;font-size:0.85rem;">Zur Preisliste</a>
-                            <a href="#angebote" class="btn btn-ghost" style="padding:8px 14px;font-size:0.85rem;">Angebote ansehen</a>
-                        </div>
-                    </article>
-
-                    <!-- Beat 2: Motorhaube öffnet / BMW-Spezialisierung (Frames 35-72) -->
-                    <article class="story-beat beat-pos-right" data-start="0.19" data-end="0.41">
-                        <div class="beat-tag">
-                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                            02 · BMW-Spezialisierung
-                        </div>
-                        <h2 class="beat-title">Haube auf für echte Präzision.</h2>
-                        <p class="beat-desc">
-                            Spezialisiert auf BMW Baureihen wie den <strong>E90 / E91 Touring</strong> sowie F- &amp; G-Modelle — und offen für alle Marken. Faire, transparente Preise und <strong>eigene Ersatzteile willkommen</strong>.
-                        </p>
-                        <div class="beat-price-chip">
-                            <span>Inspektion:</span>
-                            <strong>Klein ab 69 € · Groß ab 119 €</strong>
-                        </div>
-                    </article>
-
-                    <!-- Beat 3: Blick in den Reihensechszylinder Motorraum (Frames 73-102) -->
-                    <article class="story-beat beat-pos-left" data-start="0.41" data-end="0.59">
-                        <div class="beat-tag">
-                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-                            03 · Wartung &amp; Filterservice
-                        </div>
-                        <h2 class="beat-title">Direkt ans Herz deines Motors.</h2>
-                        <p class="beat-desc">
-                            Drehmomentgenaues Werkzeug statt Pfusch: Luftfilter (ab 15 €), Innenraumfilter (ab 15 €), Kraftstofffilter (ab 30 €) und Ölfiltergehäuse werden nach Herstellervorgabe gewartet.
-                        </p>
-                    </article>
-
-                    <!-- Beat 4: Ölfilter wird herausgeschraubt! (Frames 103-149) -->
-                    <article class="story-beat beat-pos-left" data-start="0.59" data-end="0.83">
-                        <div class="beat-tag">
-                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-                            04 · Öl- &amp; Ölfilterwechsel
-                        </div>
-                        <h2 class="beat-title">Sauber bis zur letzten Dichtung.</h2>
-                        <p class="beat-desc">
-                            Jeder Filterwechsel umfasst Gehäuse-Reinigung, frische Viton-Dichtringe und fachgerechtes Anzugsdrehmoment — egal ob angeliefertes Wunschöl oder Komplettpaket.
-                        </p>
-                        <div class="beat-price-chip">
-                            <span>Eröffnungs-Special:</span>
-                            <strong>29 € Arbeit (statt ab 35 €)</strong>
-                        </div>
-                    </article>
-
-                    <!-- Beat 5: Diagnose, Codierung & Räderwechsel (Frames 150-180) -->
-                    <article class="story-beat beat-pos-right" data-start="0.83" data-end="1.01">
-                        <div class="beat-tag">
-                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                            05 · Diagnose, Codierung &amp; Räder
-                        </div>
-                        <h2 class="beat-title">Elektronik, Check &amp; Fahrwerk.</h2>
-                        <p class="beat-desc">
-                            Tiefendiagnose, BMW-Codierungen, Batterieregistrierung, Gebrauchtwagencheck und Räderwechsel (4 Räder ab 30 € / Angebot 25 €). Jetzt Wunsch-Service direkt unten zusammenstellen.
-                        </p>
-                        <div class="beat-actions-row">
-                            <a href="#preisliste" class="btn btn-red" style="padding:9px 15px;font-size:0.86rem;">Service konfigurieren</a>
-                        </div>
-                    </article>
+                <!-- Minimal Whisper-Quiet Micro-Caption (unobstructed 3D viewport) -->
+                <div class="micro-caption-wrap">
+                    <div class="micro-caption-pill">
+                        <span class="live-dot"></span>
+                        <span id="microCaptionText">01 · Fahrzeugcheck &amp; Rundumcheck</span>
+                    </div>
                 </div>
 
                 <!-- Interactive Cinema Scrub & Playback HUD -->
@@ -1628,15 +1506,15 @@
                     </button>
 
                     <div class="chapter-pills" id="chapterPills">
-                        <button class="chapter-pill active" data-progress="0.02">01 Werkstatt</button>
-                        <button class="chapter-pill" data-progress="0.28">02 Haube auf</button>
-                        <button class="chapter-pill" data-progress="0.49">03 Motorraum</button>
-                        <button class="chapter-pill" data-progress="0.72">04 Ölfilter</button>
-                        <button class="chapter-pill" data-progress="0.93">05 Diagnose &amp; Räder</button>
+                        <button class="chapter-pill active" data-progress="0.00">01 Rundumcheck</button>
+                        <button class="chapter-pill" data-progress="0.28">02 Ölfilter</button>
+                        <button class="chapter-pill" data-progress="0.54">03 Fehlerspeicher</button>
+                        <button class="chapter-pill" data-progress="0.69">04 Codierung</button>
+                        <button class="chapter-pill" data-progress="0.86">05 Räderwechsel</button>
                     </div>
 
                     <div class="hud-progress-wrap">
-                        <span class="hud-frame-counter" id="frameCounter">FRM 001/180</span>
+                        <span class="hud-frame-counter" id="frameCounter">FRM 001/280</span>
                         <a href="#angebote" class="skip-to-prices">Preise &darr;</a>
                     </div>
                 </div>
@@ -2112,9 +1990,9 @@
         'use strict';
 
         // =====================================================================
-        // 1. HARDWARE-ACCELERATED SCROLLYTELLING FRAME ENGINE (180 FRAMES)
+        // 1. HARDWARE-ACCELERATED SCROLLYTELLING FRAME ENGINE (280 FRAMES)
         // =====================================================================
-        var TOTAL_FRAMES = 180;
+        var TOTAL_FRAMES = 280;
         var ASSET_PREFIX = 'lamotors/assets/frames/f_';
         var canvas = document.getElementById('scrollyCanvas');
         var ctx = canvas.getContext('2d', { alpha: false });
@@ -2125,7 +2003,7 @@
         var progressFill = document.getElementById('progressFill');
         var frameCounter = document.getElementById('frameCounter');
         var scrollCue = document.getElementById('scrollCue');
-        var beats = Array.prototype.slice.call(document.querySelectorAll('.story-beat'));
+        var microCaptionText = document.getElementById('microCaptionText');
         var chapterPills = Array.prototype.slice.call(document.querySelectorAll('.chapter-pill'));
         var btnAutoPlay = document.getElementById('btnAutoPlay');
         var playBtnText = document.getElementById('playBtnText');
@@ -2262,23 +2140,23 @@
                 scrollCue.classList.remove('hidden');
             }
 
-            for (var i = 0; i < beats.length; i++) {
-                var b = beats[i];
-                var s = parseFloat(b.getAttribute('data-start'));
-                var e = parseFloat(b.getAttribute('data-end'));
-                if (p >= s && p < e) {
-                    b.classList.add('active');
-                } else {
-                    b.classList.remove('active');
-                }
-            }
+            var microCaptions = [
+                '01 · Fahrzeugcheck & Rundumcheck',
+                '02 · Wartung & Ölfilterwechsel',
+                '03 · Innenraum · OBD-II Fehlerspeicher auslesen',
+                '04 · BMW-Codierung & Service-Reset',
+                '05 · Hebebühne & Räderwechsel'
+            ];
 
-            // Highlight matching chapter pill
             var activePill = 0;
-            if (p >= 0.83) activePill = 4;
-            else if (p >= 0.59) activePill = 3;
-            else if (p >= 0.41) activePill = 2;
-            else if (p >= 0.19) activePill = 1;
+            if (p >= 0.74) activePill = 4;
+            else if (p >= 0.65) activePill = 3;
+            else if (p >= 0.42) activePill = 2;
+            else if (p >= 0.17) activePill = 1;
+
+            if (microCaptionText) {
+                microCaptionText.textContent = microCaptions[activePill];
+            }
             for (var j = 0; j < chapterPills.length; j++) {
                 if (j === activePill) chapterPills[j].classList.add('active');
                 else chapterPills[j].classList.remove('active');
@@ -2335,7 +2213,7 @@
             if (isAutoPlaying) {
                 var scrollable = wrapper.offsetHeight - window.innerHeight;
                 var curP = computeScrollProgress();
-                var nextP = curP + dt * 0.085; // ~11.5 seconds silky auto showcase
+                var nextP = curP + dt * 0.062; // ~16 seconds silky full 280-frame showcase
                 if (nextP >= 1.0) {
                     nextP = 1.0;
                     setAutoPlay(false);
