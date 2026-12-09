@@ -2,34 +2,35 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>LA Motors | Kfz-Reparaturen &amp; Autoservice nach Absprache</title>
-    <meta name="description" content="Kfz-Reparaturen &amp; Autoservice nach Absprache in Landshut &amp; Umgebung: Inspektion, Ölwechsel, Reifenwechsel &amp; größere Reparaturen. Direkt anfragen via WhatsApp.">
-    <meta name="robots" content="noindex, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#060609">
+    <title>LA Motors | Kfz-Service, Diagnose &amp; BMW-Spezialist Raum Landshut</title>
+    <meta name="description" content="LA Motors – Automotive Service &amp; Diagnostics im Raum Landshut. Wartung, Inspektion, Ölwechsel ab 29 €, Fehlerspeicher, BMW-Codierungen &amp; Reparaturen nach Absprache. Eigene Ersatzteile willkommen.">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.latuning.de/lamotors">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.latuning.de/lamotors">
-    <meta property="og:title" content="LA Motors | Kfz-Reparaturen &amp; Service">
-    <meta property="og:description" content="Kfz-Reparaturen &amp; Autoservice nach Absprache in Landshut &amp; Umgebung: Ölwechsel, Reifenwechsel, Inspektion &amp; größere Reparaturen.">
-    <meta property="og:image" content="https://www.latuning.de/img/hero.png">
+    <meta property="og:title" content="LA Motors | Automotive Service &amp; Diagnostics – Landshut">
+    <meta property="og:description" content="Gelernter Kfz-Mechatroniker mit BMW-Spezialisierung im Raum Landshut. Eröffnungsangebote: Fehlerspeicher 19 €, Ölwechsel 29 €, Räderwechsel 25 €.">
+    <meta property="og:image" content="https://www.latuning.de/lamotors/assets/og_preview.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LA Motors | Kfz-Reparaturen &amp; Service">
-    <meta name="twitter:description" content="Kfz-Reparaturen &amp; Autoservice nach Absprache in Landshut &amp; Umgebung: Ölwechsel, Reifenwechsel &amp; Reparaturen aller Art.">
-    <meta name="twitter:image" content="https://www.latuning.de/img/hero.png">
+    <meta name="twitter:title" content="LA Motors | Automotive Service &amp; Diagnostics">
+    <meta name="twitter:description" content="Kfz-Reparaturen, Wartung, Ölwechsel &amp; BMW-Codierungen im Raum Landshut.">
+    <meta name="twitter:image" content="https://www.latuning.de/lamotors/assets/og_preview.jpg">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="icon" type="image/png" href="lamotors/assets/la_motors_logo.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
 
     <style>
         /* =====================================================================
-           RESET & CSS VARIABLES
+           LA MOTORS — SCROLLYTELLING DESIGN SYSTEM
            ===================================================================== */
         *, *::before, *::after {
             margin: 0;
@@ -39,897 +40,2469 @@
         }
 
         :root {
-            --bg: #080808;
-            --surface: #111114;
-            --surface-2: #16161b;
-            --surface-hover: #1e1e24;
+            --bg: #060609;
+            --bg-elevated: #0d0d13;
+            --surface: #121219;
+            --surface-2: #191923;
             --red: #E31E24;
-            --red-hover: #FF2830;
-            --red-glow: rgba(227, 30, 36, 0.28);
-            --red-glow-strong: rgba(227, 30, 36, 0.55);
-            --white: #FFFFFF;
-            --gray: #92929e;
-            --gray-light: #c8c8d4;
-            --border: rgba(255, 255, 255, 0.08);
-            --border-red: rgba(227, 30, 36, 0.4);
+            --red-light: #ff3c43;
+            --red-glow: rgba(227, 30, 36, 0.35);
+            --amber: #f59e0b;
+            --amber-glow: rgba(245, 158, 11, 0.25);
+            --silver: #e2e6ef;
+            --gray: #8f96a6;
+            --gray-light: #c6ccd9;
+            --white: #ffffff;
             --green: #25D366;
             --green-glow: rgba(37, 211, 102, 0.3);
-            --font-heading: 'Rajdhani', -apple-system, BlinkMacSystemFont, sans-serif;
-            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --border: rgba(255, 255, 255, 0.09);
+            --border-red: rgba(227, 30, 36, 0.42);
+            --font-heading: 'Rajdhani', system-ui, sans-serif;
+            --font-body: 'Inter', system-ui, sans-serif;
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --nav-h: 72px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: var(--bg);
+            color: var(--white);
+            overflow-x: clip;
+            -webkit-text-size-adjust: 100%;
         }
 
         body {
             font-family: var(--font-body);
             background: var(--bg);
             color: var(--white);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-            padding: 36px 16px 28px;
-            position: relative;
-            overflow-x: hidden;
-            line-height: 1.5;
+            line-height: 1.55;
+            overflow-x: clip;
+            max-width: 100%;
+            -webkit-font-smoothing: antialiased;
         }
 
-        /* Ambient Glow Background Effects */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 520px;
-            height: 380px;
-            background: radial-gradient(circle at center top, rgba(227, 30, 36, 0.22) 0%, rgba(227, 30, 36, 0.05) 50%, transparent 80%);
-            pointer-events: none;
-            z-index: 0;
+        .svg-stroke {
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            display: inline-block;
+            vertical-align: middle;
+            flex-shrink: 0;
         }
 
-        body::after {
-            content: '';
-            position: fixed;
-            bottom: -50px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 400px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(227, 30, 36, 0.12) 0%, transparent 70%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Subtle Carbon / Mesh Overlay */
-        .ambient-mesh {
-            position: fixed;
-            inset: 0;
-            background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 20px 20px;
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.6;
-        }
-
-        /* Linktree Container */
-        .linktree-container {
+        .container {
             width: 100%;
-            max-width: 480px;
-            position: relative;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
         }
 
-        /* Share Button (Top Right) */
-        .share-btn {
-            position: absolute;
+        /* ---------------------------------------------------------------------
+           1. TOP NAVIGATION BAR
+           --------------------------------------------------------------------- */
+        .navbar {
+            position: fixed;
             top: 0;
+            left: 0;
             right: 0;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--border);
-            color: var(--gray-light);
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            backdrop-filter: blur(8px);
+            height: var(--nav-h);
+            background: rgba(6, 6, 9, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+            z-index: 900;
+            transition: background 0.3s ease, border-color 0.3s ease;
         }
 
-        .share-btn:hover, .share-btn:active {
-            background: rgba(227, 30, 36, 0.15);
-            border-color: var(--red);
-            color: var(--white);
-            transform: scale(1.08);
-            box-shadow: 0 0 16px var(--red-glow);
+        .navbar.scrolled {
+            background: rgba(6, 6, 9, 0.94);
+            border-color: rgba(227, 30, 36, 0.32);
         }
 
-        /* Profile Header */
-        .profile-header {
-            text-align: center;
-            margin-bottom: 28px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-        }
-
-        .profile-avatar-wrap {
-            position: relative;
-            margin-bottom: 18px;
-        }
-
-        .profile-avatar-glow {
-            position: absolute;
-            inset: -4px;
-            border-radius: 50%;
-            background: conic-gradient(from 180deg at 50% 50%, var(--red) 0deg, #ff575d 120deg, var(--red) 240deg, #880e12 360deg);
-            filter: blur(8px);
-            opacity: 0.8;
-            animation: spinGlow 8s linear infinite;
-        }
-
-        @keyframes spinGlow {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .profile-avatar {
-            position: relative;
-            width: 104px;
-            height: 104px;
-            border-radius: 50%;
-            background: #0d0d10;
-            border: 2px solid rgba(255, 255, 255, 0.15);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
-        }
-
-        .profile-avatar img {
-            width: 100%;
+        .nav-inner {
             height: 100%;
-            object-fit: cover;
-            border-radius: 50%;
-        }
-
-        .profile-title {
-            font-family: var(--font-heading);
-            font-size: 2.1rem;
-            font-weight: 800;
-            letter-spacing: 0.04em;
-            color: var(--white);
-            margin-bottom: 6px;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            text-transform: uppercase;
-        }
-
-        .verified-badge {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 20px;
-            height: 20px;
-            background: var(--red);
-            border-radius: 50%;
-            color: var(--white);
-        }
-
-        .profile-tagline {
-            font-size: 0.95rem;
-            color: var(--gray-light);
-            font-weight: 400;
-            max-width: 380px;
-            line-height: 1.45;
-            margin-bottom: 14px;
-        }
-
-        .profile-badges {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            justify-content: center;
-            margin-bottom: 4px;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
         }
 
-        .badge-pill {
+        .nav-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-brand img {
+            height: 44px;
+            width: auto;
+            display: block;
+            filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.7));
+        }
+
+        .nav-location-pill {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            padding: 5px 12px;
-            background: rgba(255, 255, 255, 0.04);
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
             border: 1px solid var(--border);
-            border-radius: 20px;
-            font-size: 0.76rem;
+            font-size: 0.72rem;
             font-weight: 600;
             color: var(--gray-light);
+            letter-spacing: 0.03em;
+            white-space: normal;
+            text-align: center;
+            line-height: 1.25;
+            max-width: 100%;
+        }
+
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--red-light);
+            box-shadow: 0 0 8px var(--red-light);
+            animation: pulseDot 2s infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.45; transform: scale(0.8); }
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--gray-light);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            text-decoration: none;
+            border-radius: var(--radius-sm);
+            padding: 11px 18px;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+            white-space: nowrap;
+        }
+
+        .btn-red {
+            background: linear-gradient(135deg, var(--red) 0%, #b71117 100%);
+            color: var(--white);
+            box-shadow: 0 4px 20px var(--red-glow);
+        }
+
+        .btn-red:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(227, 30, 36, 0.55);
+        }
+
+        .btn-whatsapp {
+            background: var(--green);
+            color: #031f0d;
+            box-shadow: 0 4px 18px var(--green-glow);
+        }
+
+        .btn-whatsapp:hover {
+            background: #2ee573;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.48);
+        }
+
+        .btn-ghost {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: var(--white);
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--red);
+            background: rgba(227, 30, 36, 0.14);
+        }
+
+        .nav-toggle {
+            display: none;
+            width: 42px;
+            height: 42px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: var(--white);
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        /* ---------------------------------------------------------------------
+           2. HERO & CINEMATIC 180-FRAME SCROLLYTELLING STAGE
+           --------------------------------------------------------------------- */
+        .scrolly-wrapper {
+            position: relative;
+            width: 100%;
+            height: 580vh; /* Generous smooth scrubbing travel */
+            background: var(--bg);
+        }
+
+        .scrolly-sticky {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+            background: #050507;
+        }
+
+        #scrollyCanvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+            z-index: 1;
+        }
+
+        /* Fallback instant poster behind canvas before first draw */
+        .scrolly-poster {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+            z-index: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        /* Cinematic Dark Vignette Overlays for crisp text legibility */
+        .scrolly-vignette {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            pointer-events: none;
+            background:
+                linear-gradient(180deg, rgba(6, 6, 9, 0.72) 0%, rgba(6, 6, 9, 0.08) 18%, rgba(6, 6, 9, 0.04) 68%, rgba(6, 6, 9, 0.88) 100%),
+                radial-gradient(circle at center, transparent 42%, rgba(6, 6, 9, 0.55) 100%);
+        }
+
+        /* Subtle Top Frame Preload Bar */
+        .sequence-loader-pill {
+            position: absolute;
+            top: 84px;
+            right: 24px;
+            z-index: 6;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(12, 12, 18, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(12px);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--gray-light);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        .sequence-loader-pill.ready {
+            opacity: 0;
+            transform: translateY(-6px);
+            pointer-events: none;
+        }
+
+        /* Floating HUD Story Beats inside Sticky Stage */
+        .story-beats-layer {
+            position: absolute;
+            inset: 0;
+            z-index: 4;
+            pointer-events: none;
+        }
+
+        .story-beat {
+            position: absolute;
+            max-width: 460px;
+            padding: 22px 24px;
+            border-radius: var(--radius-md);
+            background: rgba(10, 10, 15, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-left: 3px solid var(--red);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75);
+            opacity: 0;
+            transform: translateY(22px) scale(0.98);
+            transition: opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1), transform 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+        }
+
+        .story-beat.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+        }
+
+        .beat-pos-left {
+            left: max(24px, calc((100vw - 1240px) / 2 + 24px));
+            bottom: 108px;
+        }
+
+        .beat-pos-right {
+            right: max(24px, calc((100vw - 1240px) / 2 + 24px));
+            bottom: 108px;
+        }
+
+        .beat-pos-topleft {
+            left: max(24px, calc((100vw - 1240px) / 2 + 24px));
+            top: 96px;
+        }
+
+        .beat-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--red-light);
+            margin-bottom: 6px;
+        }
+
+        .beat-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+            font-weight: 800;
+            line-height: 1.08;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+
+        .beat-desc {
+            font-size: 0.9rem;
+            color: var(--gray-light);
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .beat-price-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 8px;
+            background: rgba(227, 30, 36, 0.16);
+            border: 1px solid var(--border-red);
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .beat-price-chip strong {
+            color: #ffb74d;
+        }
+
+        .beat-actions-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        /* Scrollytelling Bottom Cinema Control Deck */
+        .cinema-hud {
+            position: absolute;
+            left: 50%;
+            bottom: 20px;
+            transform: translateX(-50%);
+            width: min(1192px, calc(100% - 32px));
+            z-index: 8;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 10px 14px;
+            background: rgba(10, 10, 15, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 14px;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.85);
+        }
+
+        .play-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 14px;
+            border-radius: 9px;
+            border: 1px solid var(--border-red);
+            background: rgba(227, 30, 36, 0.18);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.86rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .play-toggle-btn:hover,
+        .play-toggle-btn.playing {
+            background: var(--red);
+            box-shadow: 0 0 18px var(--red-glow);
+        }
+
+        .chapter-pills {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            flex: 1;
+            min-width: 0;
+            justify-content: center;
+        }
+
+        .chapter-pills::-webkit-scrollbar {
+            display: none;
+        }
+
+        .chapter-pill {
+            padding: 6px 11px;
+            border-radius: 8px;
+            background: transparent;
+            border: 1px solid transparent;
+            color: var(--gray);
+            font-family: var(--font-heading);
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+        }
+
+        .chapter-pill:hover {
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .chapter-pill.active {
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(227, 30, 36, 0.65);
+        }
+
+        .hud-progress-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .hud-frame-counter {
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--gray-light);
+            font-variant-numeric: tabular-nums;
+            letter-spacing: 0.06em;
+            min-width: 72px;
+            text-align: right;
+        }
+
+        .skip-to-prices {
+            padding: 7px 12px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: var(--gray-light);
+            text-decoration: none;
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .skip-to-prices:hover {
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .cinema-progress-track {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 14px 14px 0 0;
+            overflow: hidden;
+        }
+
+        .cinema-progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--red), #ff5c62);
+            box-shadow: 0 0 10px var(--red-light);
+        }
+
+        /* Initial Scroll Prompt Indicator */
+        .scroll-cue {
+            position: absolute;
+            left: 50%;
+            top: 100px;
+            transform: translateX(-50%);
+            z-index: 6;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 18px;
+            border-radius: 999px;
+            background: rgba(12, 12, 18, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(12px);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--white);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            transition: opacity 0.35s ease, transform 0.35s ease;
+            pointer-events: none;
+        }
+
+        .scroll-cue.hidden {
+            opacity: 0;
+            transform: translateX(-50%) translateY(-10px);
+        }
+
+        .scroll-wheel-anim {
+            width: 16px;
+            height: 24px;
+            border: 1.8px solid var(--red-light);
+            border-radius: 9px;
+            position: relative;
+        }
+
+        .scroll-wheel-anim::after {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 6px;
+            border-radius: 2px;
+            background: var(--white);
+            animation: wheelBounce 1.4s infinite ease-in-out;
+        }
+
+        @keyframes wheelBounce {
+            0%, 100% { transform: translate(-50%, 0); opacity: 1; }
+            60% { transform: translate(-50%, 8px); opacity: 0.25; }
+        }
+
+        /* ---------------------------------------------------------------------
+           3. SECTION HEADERS & ERÖFFNUNGSANGEBOTE
+           --------------------------------------------------------------------- */
+        .section {
+            padding: 86px 0;
+            position: relative;
+        }
+
+        .section-dark {
+            background: var(--bg-elevated);
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 48px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(227, 30, 36, 0.12);
+            border: 1px solid var(--border-red);
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--red-light);
+            margin-bottom: 14px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4.2vw, 3.1rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            line-height: 1.08;
+            margin-bottom: 12px;
+        }
+
+        .section-sub {
+            color: var(--gray-light);
+            font-size: 1rem;
+        }
+
+        /* Eröffnungsangebote Grid */
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px;
+        }
+
+        .offer-card {
+            background: linear-gradient(160deg, rgba(227, 30, 36, 0.14) 0%, var(--surface) 60%);
+            border: 1px solid var(--border-red);
+            border-radius: var(--radius-md);
+            padding: 22px 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.65), 0 0 26px rgba(227, 30, 36, 0.22);
+        }
+
+        .offer-badge {
+            display: inline-block;
+            align-self: flex-start;
+            font-family: var(--font-heading);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 3px 9px;
+            border-radius: 6px;
+            background: var(--red);
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .offer-name {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--white);
+            margin-bottom: 6px;
+        }
+
+        .offer-note {
+            font-size: 0.78rem;
+            color: var(--gray);
+            margin-bottom: 16px;
+        }
+
+        .offer-price-row {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 14px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .offer-price {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 800;
+            color: #ffb74d;
+            font-variant-numeric: tabular-nums;
+            line-height: 1;
+        }
+
+        .offer-regular {
+            font-size: 0.76rem;
+            color: var(--gray);
+            text-decoration: line-through;
+        }
+
+        .offer-btn {
+            width: 100%;
+            padding: 9px 12px;
+            font-size: 0.84rem;
+        }
+
+        /* ---------------------------------------------------------------------
+           4. INTERAKTIVE PREISLISTE & SERVICE-KONFIGURATOR
+           --------------------------------------------------------------------- */
+        .pricing-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+            gap: 28px;
+            align-items: start;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .pricing-layout > *,
+        .price-lists-col,
+        .price-category-card,
+        .config-summary-card,
+        .service-row,
+        .channel-card,
+        .channel-card > div:last-child {
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        .price-lists-col {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .price-category-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+        }
+
+        .price-cat-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px 12px;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .price-cat-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.04em;
         }
 
-        .badge-pill.highlight {
-            border-color: var(--border-red);
-            color: var(--white);
-            background: rgba(227, 30, 36, 0.08);
-        }
-
-        /* Links List */
-        .links-list {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            margin-bottom: 26px;
-        }
-
-        /* Link Card Base */
-        .link-card {
-            display: flex;
-            align-items: center;
-            width: 100%;
-            padding: 16px 18px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            color: var(--white);
-            text-decoration: none;
-            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-        }
-
-        .link-card::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 4px;
-            background: transparent;
-            transition: background 0.25s ease;
-        }
-
-        .link-card:hover, .link-card:active {
-            transform: translateY(-2px);
-            background: var(--surface-hover);
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 20px rgba(227, 30, 36, 0.12);
-        }
-
-        .card-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            margin-right: 14px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--border);
-            transition: all 0.25s ease;
-        }
-
-        .card-icon svg {
+        .price-cat-title svg {
+            color: var(--red-light);
             width: 22px;
             height: 22px;
         }
 
-        .card-content {
-            flex: 1;
+        .price-cat-hint {
+            font-size: 0.78rem;
+            color: var(--gray);
+        }
+
+        .service-items-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .service-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 13px 16px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            user-select: none;
+        }
+
+        .service-row:hover {
+            background: rgba(255, 255, 255, 0.055);
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+
+        .service-row.selected {
+            background: rgba(227, 30, 36, 0.12);
+            border-color: var(--red);
+            box-shadow: 0 0 18px rgba(227, 30, 36, 0.16);
+        }
+
+        .service-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             min-width: 0;
         }
 
-        .card-title-row {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 2px;
-        }
-
-        .card-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            color: var(--white);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .card-subtitle {
-            font-size: 0.8rem;
-            color: var(--gray);
-            font-weight: 400;
-            line-height: 1.3;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .card-arrow {
-            color: var(--gray);
-            flex-shrink: 0;
-            margin-left: 12px;
-            transition: all 0.25s ease;
-            display: flex;
-            align-items: center;
-        }
-
-        .link-card:hover .card-arrow {
-            color: var(--white);
-            transform: translateX(3px);
-        }
-
-        /* Specific Link Variants */
-
-        /* 1. WHATSAPP CARD (Highlighted Primary) */
-        .card-whatsapp {
-            border-color: rgba(37, 211, 102, 0.35);
-            background: linear-gradient(135deg, rgba(37, 211, 102, 0.12) 0%, rgba(17, 17, 20, 0.95) 75%);
-            position: relative;
-        }
-
-        .card-whatsapp::before {
-            background: var(--green);
-        }
-
-        .card-whatsapp .card-icon {
-            background: rgba(37, 211, 102, 0.18);
-            border-color: rgba(37, 211, 102, 0.4);
-            color: var(--green);
-        }
-
-        .card-whatsapp:hover {
-            border-color: var(--green);
-            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6), 0 0 28px var(--green-glow);
-        }
-
-        .card-whatsapp .card-title {
-            color: #dffff0;
-        }
-
-        .card-badge {
-            font-size: 0.68rem;
-            font-weight: 700;
-            padding: 2px 7px;
-            border-radius: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-
-        .badge-live {
-            background: var(--green);
-            color: #042410;
-            animation: pulseLive 2s infinite;
-        }
-
-        @keyframes pulseLive {
-            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-            70% { box-shadow: 0 0 0 6px rgba(37, 211, 102, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-        }
-
-        /* 2. INSTAGRAM CARD */
-        .card-instagram:hover {
-            border-color: rgba(225, 48, 108, 0.6);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 24px rgba(225, 48, 108, 0.25);
-        }
-
-        .card-instagram::before {
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-        }
-
-        .card-instagram .card-icon {
-            color: #ff6584;
-            background: rgba(225, 48, 108, 0.12);
-            border-color: rgba(225, 48, 108, 0.25);
-        }
-
-        /* 3. TIKTOK CARD */
-        .card-tiktok:hover {
-            border-color: rgba(0, 242, 234, 0.5);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 24px rgba(0, 242, 234, 0.2);
-        }
-
-        .card-tiktok::before {
-            background: linear-gradient(135deg, #00f2fe 0%, #fe0979 100%);
-        }
-
-        .card-tiktok .card-icon {
-            color: #00f2fe;
-            background: rgba(0, 242, 234, 0.1);
-            border-color: rgba(0, 242, 234, 0.25);
-        }
-
-        /* 4. PARTNER CARD (LA Tuning) */
-        .card-partner {
-            border-color: var(--border-red);
-            background: linear-gradient(135deg, rgba(227, 30, 36, 0.12) 0%, rgba(17, 17, 20, 0.95) 75%);
-        }
-
-        .card-partner::before {
-            background: var(--red);
-        }
-
-        .card-partner .card-icon {
-            color: var(--red);
-            background: rgba(227, 30, 36, 0.15);
-            border-color: var(--border-red);
-        }
-
-        .card-partner:hover {
-            border-color: var(--red);
-            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6), 0 0 28px var(--red-glow);
-        }
-
-        .badge-hot {
-            background: var(--red);
-            color: var(--white);
-        }
-
-        /* Info & Location Card */
-        .info-card {
-            width: 100%;
-            background: var(--surface-2);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 16px 18px;
-            margin-bottom: 24px;
-            text-align: center;
-        }
-
-        .info-title {
-            font-family: var(--font-heading);
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--gray-light);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 6px;
+        .service-check {
+            width: 22px;
+            height: 22px;
+            border-radius: 6px;
+            border: 1.5px solid rgba(255, 255, 255, 0.3);
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+            color: transparent;
         }
 
-        .info-meta {
-            font-size: 0.82rem;
+        .service-row.selected .service-check {
+            background: var(--red);
+            border-color: var(--red);
+            color: var(--white);
+        }
+
+        .service-info {
+            min-width: 0;
+        }
+
+        .service-name {
+            font-weight: 600;
+            font-size: 0.96rem;
+            color: var(--white);
+        }
+
+        .service-promo-tag {
+            display: inline-block;
+            margin-left: 6px;
+            padding: 1px 7px;
+            border-radius: 999px;
+            background: rgba(245, 158, 11, 0.18);
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            color: #fbbf24;
+            font-size: 0.7rem;
+            font-weight: 700;
+            vertical-align: middle;
+        }
+
+        .service-price {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--silver);
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Sticky Configurator Summary Box */
+        .config-summary-card {
+            position: sticky;
+            top: 92px;
+            background: linear-gradient(170deg, var(--surface-2) 0%, var(--surface) 100%);
+            border: 1px solid var(--border-red);
+            border-radius: var(--radius-lg);
+            padding: 26px;
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65);
+        }
+
+        .summary-title {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .summary-sub {
+            font-size: 0.86rem;
+            color: var(--gray);
+            margin-bottom: 18px;
+        }
+
+        .summary-field {
+            margin-bottom: 14px;
+        }
+
+        .summary-label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--gray-light);
+            margin-bottom: 6px;
+        }
+
+        .summary-input {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: var(--radius-sm);
+            background: rgba(0, 0, 0, 0.45);
+            border: 1px solid var(--border);
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .summary-input:focus {
+            border-color: var(--red);
+        }
+
+        .parts-toggle {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .parts-btn {
+            padding: 10px 8px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border);
+            color: var(--gray-light);
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .parts-btn.active {
+            background: rgba(227, 30, 36, 0.16);
+            border-color: var(--red);
+            color: var(--white);
+        }
+
+        .selected-list-box {
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-sm);
+            padding: 14px;
+            margin: 16px 0;
+            min-height: 82px;
+        }
+
+        .selected-empty {
+            font-size: 0.84rem;
+            color: var(--gray);
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        .selected-chip-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.84rem;
+            padding: 4px 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+        }
+
+        .selected-chip-row:last-child {
+            border-bottom: none;
+        }
+
+        .summary-total-row {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .summary-total-val {
+            font-family: var(--font-heading);
+            font-size: 2.1rem;
+            font-weight: 800;
+            color: #ffb74d;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .legal-price-disclaimer {
+            margin-top: 24px;
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            font-size: 0.84rem;
+            color: var(--gray-light);
+            line-height: 1.55;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .legal-price-disclaimer svg {
+            color: var(--red-light);
+            margin-top: 2px;
+        }
+
+        /* ---------------------------------------------------------------------
+           5. QUALITÄTSVERSPRECHEN & BMW SPEZIALISIERUNG
+           --------------------------------------------------------------------- */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .pillar-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 24px 20px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .pillar-card:hover {
+            border-color: var(--border-red);
+            transform: translateY(-3px);
+        }
+
+        .pillar-icon-box {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(227, 30, 36, 0.14);
+            border: 1px solid var(--border-red);
+            color: var(--red-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .pillar-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .pillar-card p {
+            font-size: 0.88rem;
             color: var(--gray);
             line-height: 1.5;
         }
 
-        .info-meta a {
-            color: var(--white);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .info-meta a:hover {
-            color: var(--red);
-        }
-
-        .quick-icon-bar {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            margin-top: 14px;
-        }
-
-        .quick-icon-btn {
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid var(--border);
-            color: var(--gray-light);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
-
-        .quick-icon-btn:hover {
-            background: rgba(227, 30, 36, 0.15);
-            border-color: var(--red);
-            color: var(--white);
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        .linktree-footer {
-            width: 100%;
-            text-align: center;
-            padding-top: 10px;
-        }
-
-        .footer-legal-links {
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        /* ---------------------------------------------------------------------
+           6. SOCIAL & KONTAKT HUB (Integrated LA Motors Channels)
+           --------------------------------------------------------------------- */
+        .channels-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
             gap: 16px;
-            margin-bottom: 8px;
+            max-width: 920px;
+            margin: 0 auto;
         }
 
-        .footer-legal-links a {
-            color: var(--gray);
-            font-size: 0.78rem;
+        .channel-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 20px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
             text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .footer-legal-links a:hover {
             color: var(--white);
+            transition: all 0.24s ease;
         }
 
-        .footer-legal-links span {
-            color: rgba(255, 255, 255, 0.2);
-            font-size: 0.75rem;
+        .channel-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.24);
+            background: var(--surface-2);
         }
 
-        .footer-copy {
-            font-size: 0.72rem;
-            color: rgba(255, 255, 255, 0.28);
+        .channel-card.wa {
+            border-color: rgba(37, 211, 102, 0.42);
+            background: linear-gradient(135deg, rgba(37, 211, 102, 0.12) 0%, var(--surface) 75%);
         }
 
-        /* Toast Notification */
+        .channel-card.ig:hover {
+            border-color: rgba(225, 48, 108, 0.65);
+        }
+
+        .channel-card.tt:hover {
+            border-color: rgba(0, 242, 234, 0.55);
+        }
+
+        .channel-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.06);
+            flex-shrink: 0;
+        }
+
+        .channel-card.wa .channel-icon { color: var(--green); background: rgba(37, 211, 102, 0.16); }
+        .channel-card.ig .channel-icon { color: #ff6584; background: rgba(225, 48, 108, 0.14); }
+        .channel-card.tt .channel-icon { color: #00f2fe; background: rgba(0, 242, 234, 0.12); }
+        .channel-card.partner .channel-icon { color: var(--red-light); background: rgba(227, 30, 36, 0.16); }
+
+        .channel-title {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .channel-sub {
+            font-size: 0.82rem;
+            color: var(--gray);
+        }
+
+        /* ---------------------------------------------------------------------
+           7. FOOTER & LEGAL
+           --------------------------------------------------------------------- */
+        .footer {
+            background: #040406;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 46px 0 36px;
+        }
+
+        .footer-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 32px;
+            flex-wrap: wrap;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .footer-brand img {
+            height: 46px;
+            width: auto;
+            margin-bottom: 10px;
+        }
+
+        .footer-brand p {
+            color: var(--gray);
+            font-size: 0.86rem;
+            max-width: 380px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: var(--gray-light);
+            text-decoration: none;
+            font-size: 0.86rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--red-light);
+        }
+
+        .footer-legal {
+            margin-top: 20px;
+            font-size: 0.76rem;
+            color: var(--gray);
+            line-height: 1.65;
+        }
+
+        .footer-legal strong {
+            color: var(--gray-light);
+        }
+
         .toast {
             position: fixed;
-            bottom: 24px;
+            bottom: 80px;
             left: 50%;
-            transform: translateX(-50%) translateY(40px);
-            background: #1c1c22;
+            transform: translateX(-50%) translateY(20px);
+            background: #1b1b24;
             border: 1px solid var(--red);
             color: var(--white);
-            padding: 10px 22px;
-            border-radius: 24px;
+            padding: 10px 20px;
+            border-radius: 999px;
             font-size: 0.85rem;
-            font-weight: 500;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7), 0 0 20px var(--red-glow);
+            font-weight: 600;
             opacity: 0;
             pointer-events: none;
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 100;
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            transition: all 0.3s ease;
+            z-index: 950;
         }
 
         .toast.show {
-            transform: translateX(-50%) translateY(0);
             opacity: 1;
+            transform: translateX(-50%) translateY(0);
         }
 
-        @media (max-width: 480px) {
-            body {
-                padding: 24px 14px 24px;
+        /* ---------------------------------------------------------------------
+           8. RESPONSIVE BREAKPOINTS (TABLET, IPHONE & ANDROID PORTRAIT)
+           --------------------------------------------------------------------- */
+        @media (max-width: 1120px) {
+            .offers-grid {
+                grid-template-columns: repeat(3, 1fr);
             }
-            .profile-title {
-                font-size: 1.85rem;
+            .pricing-layout {
+                grid-template-columns: 1fr;
             }
-            .profile-avatar {
-                width: 96px;
-                height: 96px;
+            .config-summary-card {
+                position: static;
+            }
+            .pillars-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 16px;
+            }
+            .nav-links,
+            .nav-location-pill {
+                display: none;
+            }
+            .nav-actions .btn-whatsapp {
+                padding: 8px 12px;
+                font-size: 0.84rem;
+            }
+            .nav-toggle {
+                display: inline-flex;
+            }
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: var(--nav-h);
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(6, 6, 9, 0.97);
+                backdrop-filter: blur(22px);
+                padding: 24px 16px;
+                gap: 12px;
+                z-index: 901;
+            }
+            .nav-links.open a {
+                display: block;
+                width: 100%;
+                padding: 14px 16px;
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: var(--radius-sm);
+                font-size: 1rem;
+            }
+
+            /* Mobile Portrait Scrollytelling Optimization */
+            .scrolly-wrapper {
+                height: 520vh;
+            }
+            .story-beat {
+                left: 12px !important;
+                right: 12px !important;
+                top: auto !important;
+                bottom: 112px !important;
+                max-width: none;
+                padding: 14px 15px;
+            }
+            .beat-title {
+                font-size: 1.28rem;
+            }
+            .beat-desc {
+                font-size: 0.82rem;
+                margin-bottom: 8px;
+            }
+            .cinema-hud {
+                width: calc(100% - 20px);
+                bottom: 10px;
+                padding: 9px 10px;
+                gap: 8px;
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+            .play-toggle-btn {
+                order: 1;
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+            .hud-progress-wrap {
+                order: 2;
+                gap: 8px;
+            }
+            .hud-frame-counter {
+                display: inline-block;
+                font-size: 0.74rem;
+                min-width: auto;
+            }
+            .skip-to-prices {
+                display: inline-block;
+                padding: 5px 10px;
+                font-size: 0.74rem;
+            }
+            .chapter-pills {
+                order: 3;
+                flex: 1 0 100%;
+                width: 100%;
+                justify-content: flex-start;
+                padding-top: 6px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+            }
+            .chapter-pill {
+                font-size: 0.74rem;
+                padding: 5px 9px;
+                flex-shrink: 0;
+            }
+            .scroll-cue {
+                top: 84px;
+                font-size: 0.74rem;
+                padding: 6px 14px;
+            }
+            .sequence-loader-pill {
+                top: 122px;
+                right: 12px;
+            }
+
+            .section {
+                padding: 56px 0;
+            }
+            .offers-grid {
+                grid-template-columns: 1fr;
+                max-width: 420px;
+                margin: 0 auto;
+            }
+            .pillars-grid {
+                grid-template-columns: 1fr;
+                max-width: 420px;
+                margin: 0 auto;
+            }
+            .channels-grid {
+                grid-template-columns: 1fr;
+                max-width: 420px;
+            }
+            .pricing-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+            .price-category-card,
+            .config-summary-card {
+                padding: 18px 14px;
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .service-row {
+                padding: 11px 10px;
+                gap: 8px;
+            }
+            .service-name {
+                font-size: 0.86rem;
+                overflow-wrap: break-word;
+            }
+            .service-price {
+                font-size: 1.05rem;
+            }
+            .legal-price-disclaimer {
+                padding: 14px 12px;
+                font-size: 0.8rem;
+            }
+            .footer-top {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .footer-brand img {
+                margin: 0 auto 10px;
+            }
+            .footer-links {
+                justify-content: center;
+            }
+            .footer-legal {
+                text-align: center;
             }
         }
     </style>
 </head>
 <body>
-    <div class="ambient-mesh"></div>
 
-    <div class="linktree-container">
-        <!-- Share Button -->
-        <button class="share-btn" id="btnShare" aria-label="Seite teilen" title="Link teilen">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="18" cy="5" r="3"></circle>
-                <circle cx="6" cy="12" r="3"></circle>
-                <circle cx="18" cy="19" r="3"></circle>
-                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-            </svg>
-        </button>
-
-        <!-- Profile Header -->
-        <header class="profile-header">
-            <div class="profile-avatar-wrap">
-                <div class="profile-avatar-glow"></div>
-                <div class="profile-avatar">
-                    <img src="img/la_motors_logo.jpg" alt="LA Motors Logo" onerror="this.onerror=null; this.src='img/logo.png';">
-                </div>
-            </div>
-
-            <h1 class="profile-title">
-                LA Motors
-                <span class="verified-badge" title="Offizielles Profil">
-                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="nav-brand">
+                <img src="lamotors/assets/la_motors_logo.png" alt="LA Motors Logo">
+                <span class="nav-location-pill">
+                    <span class="live-dot"></span>
+                    Raum Landshut · Termine nach Absprache
                 </span>
-            </h1>
-
-            <p class="profile-tagline">
-                Kfz-Reparaturen &amp; Autoservice nach Absprache in Landshut &amp; Umgebung.
-            </p>
-
-            <div class="profile-badges">
-                <span class="badge-pill highlight">🔧 Reparaturen nach Absprache</span>
-                <span class="badge-pill">🛢️ Ölwechsel &amp; Service</span>
-                <span class="badge-pill">🛞 Reifenwechsel</span>
-                <span class="badge-pill">⚙️ Auch größere Reparaturen</span>
-            </div>
-        </header>
-
-        <!-- Main Links List -->
-        <main class="links-list">
-
-            <!-- 1. WHATSAPP (PRIMARY CALL TO ACTION) -->
-            <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20ben%C3%B6tige%20eine%20Kfz-Reparatur%20%2F%20Service%20(z.%20B.%20%C3%96lwechsel%2C%20Reifen%2C%20Inspektion%20oder%20gr%C3%B6%C3%9Fere%20Reparatur)." 
-               class="link-card card-whatsapp" 
-               target="_blank" 
-               rel="noopener noreferrer">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">WhatsApp Reparatur- &amp; Serviceanfrage</span>
-                        <span class="card-badge badge-live">Online</span>
-                    </div>
-                    <p class="card-subtitle">Ölwechsel, Reifen, Inspektion &amp; Reparaturen anfragen</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
             </a>
 
-            <!-- 2. LEISTUNGEN & REPARATUREN -->
-            <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20m%C3%B6chte%20mich%20nach%20folgender%20Reparatur%20%2F%20Leistung%20erkundigen%3A" 
-               class="link-card card-partner">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">Reparaturen &amp; Service</span>
-                        <span class="card-badge badge-hot">Nach Absprache</span>
-                    </div>
-                    <p class="card-subtitle">Ölwechsel, Reifen, Service, Bremsen &amp; Großreparaturen</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
-            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#scrollytelling">Werkstatt-Tour</a></li>
+                    <li><a href="#angebote">Eröffnungsangebote</a></li>
+                    <li><a href="#preisliste">Preisliste</a></li>
+                    <li><a href="#qualitaet">Qualität</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
 
-            <!-- 3. INSTAGRAM -->
-            <a href="https://www.instagram.com/la_motors_landshut/" 
-               class="link-card card-instagram" 
-               target="_blank" 
-               rel="noopener noreferrer">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">Instagram (@la_motors_landshut)</span>
-                    </div>
-                    <p class="card-subtitle">Werkstatt-Einblicke, Reparaturen &amp; Stories</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
-            </a>
-
-            <!-- 4. TIKTOK -->
-            <a href="https://www.tiktok.com/@la_motorss?_r=1&amp;_t=ZG-9ArXKbK0Mm9" 
-               class="link-card card-tiktok" 
-               target="_blank" 
-               rel="noopener noreferrer">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">TikTok (@la_motorss)</span>
-                    </div>
-                    <p class="card-subtitle">Werkstatt-Videos, Reparatur-Clips &amp; Sound</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
-            </a>
-
-            <!-- 5. DIREKTER ANRUF -->
-            <a href="tel:+4917672201514" 
-               class="link-card">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">Direkt anrufen</span>
-                    </div>
-                    <p class="card-subtitle">+49 176 72201514 (Terminabsprache)</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
-            </a>
-
-            <!-- 6. PARTNER: LA TUNING -->
-            <a href="https://www.latuning.de/" 
-               class="link-card">
-                <div class="card-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                    </svg>
-                </div>
-                <div class="card-content">
-                    <div class="card-title-row">
-                        <span class="card-title">Partner: LA Tuning</span>
-                    </div>
-                    <p class="card-subtitle">Chiptuning, Stage 1/2 &amp; Fahrzeug-Konfigurator</p>
-                </div>
-                <div class="card-arrow">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="9 18 15 12 9 6"></polyline>
-                    </svg>
-                </div>
-            </a>
-
-        </main>
-
-        <!-- Location & Contact Info Card -->
-        <div class="info-card">
-            <div class="info-title">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1-18 0z"></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                Kfz-Service &amp; Reparatur nach Absprache
-            </div>
-            <p class="info-meta">
-                Landshut &amp; Umgebung<br>
-                Telefon &amp; WhatsApp: <a href="tel:+4917672201514">+49 176 72201514</a><br>
-                E-Mail: <a href="mailto:la_tuning@outlook.com">la_tuning@outlook.com</a>
-            </p>
-
-            <div class="quick-icon-bar">
-                <a href="https://wa.me/4917672201514" class="quick-icon-btn" title="WhatsApp" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                    </svg>
+            <div class="nav-actions">
+                <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20mein%20Fahrzeug%20anfragen." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
                 </a>
-                <a href="https://www.instagram.com/la_motors_landshut/" class="quick-icon-btn" title="Instagram" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    </svg>
-                </a>
-                <a href="https://www.tiktok.com/@la_motorss?_r=1&amp;_t=ZG-9ArXKbK0Mm9" class="quick-icon-btn" title="TikTok" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
-                    </svg>
-                </a>
-                <a href="tel:+4917672201514" class="quick-icon-btn" title="Telefon">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                    </svg>
-                </a>
+                <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+                    <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
             </div>
         </div>
+    </header>
 
-        <!-- Footer Legal Links -->
-        <footer class="linktree-footer">
-            <div class="footer-legal-links">
-                <a href="impressum.html">Impressum</a>
-                <span>•</span>
-                <a href="datenschutz.html">Datenschutz</a>
+    <!-- =====================================================================
+         1. SCROLLYTELLING CINEMA STAGE (180 RAYTRACED BLENDER FRAMES)
+         ===================================================================== -->
+    <main id="top">
+        <section class="scrolly-wrapper" id="scrollytelling" aria-label="Interaktive BMW E91 Werkstatt-Tour">
+            <div class="scrolly-sticky">
+                <img src="lamotors/assets/frames/f_0001.webp" alt="LA Motors BMW E91 Werkstatt" class="scrolly-poster" id="scrollyPoster">
+                <canvas id="scrollyCanvas"></canvas>
+                <div class="scrolly-vignette"></div>
+
+                <!-- Scroll Prompt Indicator -->
+                <div class="scroll-cue" id="scrollCue">
+                    <span class="scroll-wheel-anim"></span>
+                    <span>Scrollen zum Starten – oder unten auf Play drücken</span>
+                </div>
+
+                <!-- Preloader Status Badge -->
+                <div class="sequence-loader-pill" id="loaderPill">
+                    <span class="live-dot"></span>
+                    <span id="loaderText">Lade 3D-Werkstatt...</span>
+                </div>
+
+                <!-- 5 Synchronized Scrollytelling Beats -->
+                <div class="story-beats-layer">
+                    <!-- Beat 1: Werkstatt Intro (Frames 1-34) -->
+                    <article class="story-beat beat-pos-left active" data-start="0.00" data-end="0.19">
+                        <div class="beat-tag">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            01 · Willkommen bei LA Motors
+                        </div>
+                        <h1 class="beat-title">Dein Fahrzeug. Unsere Leidenschaft.</h1>
+                        <p class="beat-desc">
+                            Automotive Service &amp; Diagnostics im <strong>Raum Landshut</strong>. Persönliche Betreuung durch einen gelernten Kfz-Mechatroniker — vom präzisen Service bis zu größeren Reparaturen nach Absprache.
+                        </p>
+                        <div class="beat-price-chip">
+                            <span>Eröffnungsangebot:</span>
+                            <strong>Ölwechsel (Arbeit) 29 €</strong>
+                        </div>
+                        <div class="beat-actions-row">
+                            <a href="#preisliste" class="btn btn-red" style="padding:8px 14px;font-size:0.85rem;">Zur Preisliste</a>
+                            <a href="#angebote" class="btn btn-ghost" style="padding:8px 14px;font-size:0.85rem;">Angebote ansehen</a>
+                        </div>
+                    </article>
+
+                    <!-- Beat 2: Motorhaube öffnet / BMW-Spezialisierung (Frames 35-72) -->
+                    <article class="story-beat beat-pos-right" data-start="0.19" data-end="0.41">
+                        <div class="beat-tag">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            02 · BMW-Spezialisierung
+                        </div>
+                        <h2 class="beat-title">Haube auf für echte Präzision.</h2>
+                        <p class="beat-desc">
+                            Spezialisiert auf BMW Baureihen wie den <strong>E90 / E91 Touring</strong> sowie F- &amp; G-Modelle — und offen für alle Marken. Faire, transparente Preise und <strong>eigene Ersatzteile willkommen</strong>.
+                        </p>
+                        <div class="beat-price-chip">
+                            <span>Inspektion:</span>
+                            <strong>Klein ab 69 € · Groß ab 119 €</strong>
+                        </div>
+                    </article>
+
+                    <!-- Beat 3: Blick in den Reihensechszylinder Motorraum (Frames 73-102) -->
+                    <article class="story-beat beat-pos-left" data-start="0.41" data-end="0.59">
+                        <div class="beat-tag">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                            03 · Wartung &amp; Filterservice
+                        </div>
+                        <h2 class="beat-title">Direkt ans Herz deines Motors.</h2>
+                        <p class="beat-desc">
+                            Drehmomentgenaues Werkzeug statt Pfusch: Luftfilter (ab 15 €), Innenraumfilter (ab 15 €), Kraftstofffilter (ab 30 €) und Ölfiltergehäuse werden nach Herstellervorgabe gewartet.
+                        </p>
+                    </article>
+
+                    <!-- Beat 4: Ölfilter wird herausgeschraubt! (Frames 103-149) -->
+                    <article class="story-beat beat-pos-left" data-start="0.59" data-end="0.83">
+                        <div class="beat-tag">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                            04 · Öl- &amp; Ölfilterwechsel
+                        </div>
+                        <h2 class="beat-title">Sauber bis zur letzten Dichtung.</h2>
+                        <p class="beat-desc">
+                            Jeder Filterwechsel umfasst Gehäuse-Reinigung, frische Viton-Dichtringe und fachgerechtes Anzugsdrehmoment — egal ob angeliefertes Wunschöl oder Komplettpaket.
+                        </p>
+                        <div class="beat-price-chip">
+                            <span>Eröffnungs-Special:</span>
+                            <strong>29 € Arbeit (statt ab 35 €)</strong>
+                        </div>
+                    </article>
+
+                    <!-- Beat 5: Diagnose, Codierung & Räderwechsel (Frames 150-180) -->
+                    <article class="story-beat beat-pos-right" data-start="0.83" data-end="1.01">
+                        <div class="beat-tag">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="15" height="15"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            05 · Diagnose, Codierung &amp; Räder
+                        </div>
+                        <h2 class="beat-title">Elektronik, Check &amp; Fahrwerk.</h2>
+                        <p class="beat-desc">
+                            Tiefendiagnose, BMW-Codierungen, Batterieregistrierung, Gebrauchtwagencheck und Räderwechsel (4 Räder ab 30 € / Angebot 25 €). Jetzt Wunsch-Service direkt unten zusammenstellen.
+                        </p>
+                        <div class="beat-actions-row">
+                            <a href="#preisliste" class="btn btn-red" style="padding:9px 15px;font-size:0.86rem;">Service konfigurieren</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Interactive Cinema Scrub & Playback HUD -->
+                <div class="cinema-hud">
+                    <div class="cinema-progress-track">
+                        <div class="cinema-progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <button class="play-toggle-btn" id="btnAutoPlay" type="button" title="Video automatisch abspielen / pausieren">
+                        <svg class="svg-stroke" id="playIcon" viewBox="0 0 24 24" width="16" height="16"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/></svg>
+                        <span id="playBtnText">Play</span>
+                    </button>
+
+                    <div class="chapter-pills" id="chapterPills">
+                        <button class="chapter-pill active" data-progress="0.02">01 Werkstatt</button>
+                        <button class="chapter-pill" data-progress="0.28">02 Haube auf</button>
+                        <button class="chapter-pill" data-progress="0.49">03 Motorraum</button>
+                        <button class="chapter-pill" data-progress="0.72">04 Ölfilter</button>
+                        <button class="chapter-pill" data-progress="0.93">05 Diagnose &amp; Räder</button>
+                    </div>
+
+                    <div class="hud-progress-wrap">
+                        <span class="hud-frame-counter" id="frameCounter">FRM 001/180</span>
+                        <a href="#angebote" class="skip-to-prices">Preise &darr;</a>
+                    </div>
+                </div>
             </div>
-            <div class="footer-copy">
-                &copy; 2026 LA Motors. Alle Rechte vorbehalten.
+        </section>
+
+        <!-- =====================================================================
+             2. ERÖFFNUNGSANGEBOTE (ZEITLICH BEGRENZT)
+             ===================================================================== -->
+        <section class="section section-dark" id="angebote">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">
+                        <svg class="svg-stroke" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        Zeitlich begrenzt
+                    </div>
+                    <h2 class="section-title">Eröffnungsangebote</h2>
+                    <p class="section-sub">Unsere limitierten Kennenlern-Konditionen für deinen ersten Werkstattbesuch im Raum Landshut.</p>
+                </div>
+
+                <div class="offers-grid">
+                    <div class="offer-card">
+                        <div>
+                            <span class="offer-badge">Angebot</span>
+                            <h3 class="offer-name">Fehlerspeicher auslesen</h3>
+                            <p class="offer-note">Kompletter Steuergeräte-Check inkl. Fehlercode-Protokoll</p>
+                        </div>
+                        <div>
+                            <div class="offer-price-row">
+                                <span class="offer-price">19 €</span>
+                                <span class="offer-regular">ab 25 €</span>
+                            </div>
+                            <button class="btn btn-red offer-btn" data-select-service="Fehlerspeicher auslesen (Eröffnungsangebot)" data-price="19">In Anfrage übernehmen</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div>
+                            <span class="offer-badge">Bestseller</span>
+                            <h3 class="offer-name">Ölwechsel (Arbeitsleistung)</h3>
+                            <p class="offer-note">Fachgerechter Öl- &amp; Ölfilterwechsel (eigenes Öl willkommen)</p>
+                        </div>
+                        <div>
+                            <div class="offer-price-row">
+                                <span class="offer-price">29 €</span>
+                                <span class="offer-regular">ab 35 €</span>
+                            </div>
+                            <button class="btn btn-red offer-btn" data-select-service="Ölwechsel Arbeitsleistung (Eröffnungsangebot)" data-price="29">In Anfrage übernehmen</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div>
+                            <span class="offer-badge">Angebot</span>
+                            <h3 class="offer-name">Räderwechsel</h3>
+                            <p class="offer-note">Alle 4 Räder umstecken inkl. korrektem Drehmoment</p>
+                        </div>
+                        <div>
+                            <div class="offer-price-row">
+                                <span class="offer-price">25 €</span>
+                                <span class="offer-regular">ab 30 €</span>
+                            </div>
+                            <button class="btn btn-red offer-btn" data-select-service="Räderwechsel 4 Räder (Eröffnungsangebot)" data-price="25">In Anfrage übernehmen</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div>
+                            <span class="offer-badge">Angebot</span>
+                            <h3 class="offer-name">Fahrzeugcheck</h3>
+                            <p class="offer-note">Gründlicher Rundum-Check (z. B. vor Urlaub oder Kauf)</p>
+                        </div>
+                        <div>
+                            <div class="offer-price-row">
+                                <span class="offer-price">29 €</span>
+                                <span class="offer-regular">ab 49 €</span>
+                            </div>
+                            <button class="btn btn-red offer-btn" data-select-service="Fahrzeugcheck (Eröffnungsangebot)" data-price="29">In Anfrage übernehmen</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div>
+                            <span class="offer-badge">BMW Special</span>
+                            <h3 class="offer-name">BMW-Codierung</h3>
+                            <p class="offer-note">Individuelle Komfortfunktionen &amp; Nachrüstungs-Codierung</p>
+                        </div>
+                        <div>
+                            <div class="offer-price-row">
+                                <span class="offer-price">ab 25 €</span>
+                                <span class="offer-regular">ab 30 €</span>
+                            </div>
+                            <button class="btn btn-red offer-btn" data-select-service="BMW-Codierung (Eröffnungsangebot)" data-price="25">In Anfrage übernehmen</button>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </footer>
-    </div>
+        </section>
 
-    <!-- Toast Notification -->
-    <div class="toast" id="toastNotice">Link in Zwischenablage kopiert!</div>
+        <!-- =====================================================================
+             3. INTERAKTIVE PREISLISTE & WHATSAPP SERVICE-KONFIGURATOR
+             ===================================================================== -->
+        <section class="section" id="preisliste">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">
+                        <svg class="svg-stroke" viewBox="0 0 24 24" width="16" height="16"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                        Preisliste (Auszug)
+                    </div>
+                    <h2 class="section-title">Leistungen &amp; Service-Konfigurator</h2>
+                    <p class="section-sub">Tippe gewünschte Leistungen einfach an und stelle dir deine unverbindliche Terminanfrage per WhatsApp oder Instagram DM zusammen.</p>
+                </div>
 
-    <!-- Script for Share & Copy -->
+                <div class="pricing-layout">
+                    <!-- Left: Two Service Categories matching Instagram Price List -->
+                    <div class="price-lists-col">
+                        <!-- Category 1: WARTUNG & SERVICE -->
+                        <div class="price-category-card">
+                            <div class="price-cat-head">
+                                <h3 class="price-cat-title">
+                                    <svg class="svg-stroke" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                                    Wartung &amp; Service
+                                </h3>
+                                <span class="price-cat-hint">Klick zum Auswählen</span>
+                            </div>
+
+                            <div class="service-items-list">
+                                <div class="service-row" data-name="Öl- und Ölfilterwechsel" data-price="35" data-promo="29">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info">
+                                            <div class="service-name">Öl- und Ölfilterwechsel <span class="service-promo-tag">Angebot 29 €</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="service-price">ab 35 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Luftfilterwechsel" data-price="15">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Luftfilterwechsel</div></div>
+                                    </div>
+                                    <div class="service-price">ab 15 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Innenraumfilterwechsel" data-price="15">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Innenraumfilterwechsel</div></div>
+                                    </div>
+                                    <div class="service-price">ab 15 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Kraftstofffilterwechsel" data-price="30">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Kraftstofffilterwechsel</div></div>
+                                    </div>
+                                    <div class="service-price">ab 30 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Kleine Inspektion" data-price="69">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Kleine Inspektion</div></div>
+                                    </div>
+                                    <div class="service-price">ab 69 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Große Inspektion" data-price="119">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Große Inspektion</div></div>
+                                    </div>
+                                    <div class="service-price">ab 119 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Batteriewechsel" data-price="25">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Batteriewechsel</div></div>
+                                    </div>
+                                    <div class="service-price">ab 25 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Räderwechsel (4 Räder)" data-price="30" data-promo="25">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Räderwechsel (4 Räder) <span class="service-promo-tag">Angebot 25 €</span></div></div>
+                                    </div>
+                                    <div class="service-price">ab 30 €</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category 2: DIAGNOSE & CODIERUNG -->
+                        <div class="price-category-card">
+                            <div class="price-cat-head">
+                                <h3 class="price-cat-title">
+                                    <svg class="svg-stroke" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                    Diagnose &amp; Codierung
+                                </h3>
+                                <span class="price-cat-hint">Klick zum Auswählen</span>
+                            </div>
+
+                            <div class="service-items-list">
+                                <div class="service-row" data-name="Fehlerspeicher auslesen" data-price="25" data-promo="19">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Fehlerspeicher auslesen <span class="service-promo-tag">Angebot 19 €</span></div></div>
+                                    </div>
+                                    <div class="service-price">ab 25 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Erweiterte Fahrzeugdiagnose" data-price="45">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Erweiterte Fahrzeugdiagnose</div></div>
+                                    </div>
+                                    <div class="service-price">ab 45 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="BMW-Codierungen" data-price="30" data-promo="25">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">BMW-Codierungen <span class="service-promo-tag">Angebot ab 25 €</span></div></div>
+                                    </div>
+                                    <div class="service-price">ab 30 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Batterieregistrierung" data-price="20">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Batterieregistrierung</div></div>
+                                    </div>
+                                    <div class="service-price">ab 20 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Serviceintervall zurücksetzen" data-price="15">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Serviceintervall zurücksetzen</div></div>
+                                    </div>
+                                    <div class="service-price">ab 15 €</div>
+                                </div>
+
+                                <div class="service-row" data-name="Gebrauchtwagencheck" data-price="49" data-promo="29">
+                                    <div class="service-left">
+                                        <div class="service-check"><svg class="svg-stroke" viewBox="0 0 24 24" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg></div>
+                                        <div class="service-info"><div class="service-name">Gebrauchtwagencheck <span class="service-promo-tag">Check 29 €</span></div></div>
+                                    </div>
+                                    <div class="service-price">ab 49 €</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="legal-price-disclaimer">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            <div>
+                                <strong>Preishinweis:</strong> Preise ausschließlich für Arbeitsleistungen. Materialkosten separat. Fahrzeug- und aufwandsabhängige Preise. Auch größere Reparaturen (z.&nbsp;B. Bremsen, Fahrwerk, Instandsetzung) bieten wir jederzeit individuell nach Absprache an. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und nicht gesondert ausgewiesen (Kleinunternehmerregelung).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Live Inquiry Configurator -->
+                    <aside class="config-summary-card" id="konfigurator">
+                        <h3 class="summary-title">Deine Service-Anfrage</h3>
+                        <p class="summary-sub">Stelle deine Leistungen zusammen und sende uns direkt eine Nachricht.</p>
+
+                        <div class="summary-field">
+                            <label class="summary-label" for="vehicleInput">Fahrzeug / Modell (optional)</label>
+                            <input type="text" id="vehicleInput" class="summary-input" placeholder="z. B. BMW E91 320d Touring, Bj. 2010">
+                        </div>
+
+                        <div class="summary-field">
+                            <span class="summary-label">Ersatzteile &amp; Öl</span>
+                            <div class="parts-toggle">
+                                <button type="button" class="parts-btn active" data-parts="Eigene Ersatzteile mitbringen (willkommen)">Eigene Teile</button>
+                                <button type="button" class="parts-btn" data-parts="Materialbeschaffung durch LA Motors gewünscht">Über LA Motors</button>
+                            </div>
+                        </div>
+
+                        <div class="summary-field">
+                            <label class="summary-label" for="notesInput">Zusatzwunsch / Größere Reparatur (optional)</label>
+                            <input type="text" id="notesInput" class="summary-input" placeholder="z. B. Bremsbeläge VA, Wunschtermin">
+                        </div>
+
+                        <div class="selected-list-box" id="selectedListBox">
+                            <div class="selected-empty">Wähle links Leistungen oder oben ein Eröffnungsangebot aus.</div>
+                        </div>
+
+                        <div class="summary-total-row">
+                            <span style="font-size:0.86rem;color:var(--gray-light);font-weight:600;">Richtwert Arbeitsleistung:</span>
+                            <span class="summary-total-val" id="summaryTotal">ab 0 €</span>
+                        </div>
+
+                        <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20Termin." id="btnSendWa" class="btn btn-whatsapp" style="width:100%;height:50px;margin-bottom:10px;" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            Via WhatsApp anfragen
+                        </a>
+                        <a href="https://www.instagram.com/la_motors_landshut/" class="btn btn-ghost" style="width:100%;height:44px;font-size:0.86rem;" target="_blank" rel="noopener">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="17" height="17"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            Instagram DM (@la_motors_landshut)
+                        </a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             4. QUALITÄTSVERSPRECHEN (LAUT FLYER)
+             ===================================================================== -->
+        <section class="section section-dark" id="qualitaet">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">
+                        <svg class="svg-stroke" viewBox="0 0 24 24" width="16" height="16"><polyline points="20 6 9 17 4 12"/></svg>
+                        Warum LA Motors
+                    </div>
+                    <h2 class="section-title">Schrauberkunst mit System</h2>
+                    <p class="section-sub">Präzise Werkstattarbeit ohne unpersönliche Fließband-Abfertigung im Raum Landshut.</p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3>Gelernter Kfz-Mechatroniker</h3>
+                        <p>Fundierte Ausbildung, präzises Werkzeug und echte Diagnosekompetenz statt blindem Teiletausch.</p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+                        </div>
+                        <h3>BMW-Spezialisierung</h3>
+                        <p>Umfassende Erfahrung bei E-, F- &amp; G-Modellen (z.&nbsp;B. E90/E91, N52, N54, B47, B58) inklusive Codierung — und alle weiteren Marken.</p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        </div>
+                        <h3>Eigene Ersatzteile willkommen</h3>
+                        <p>Du hast dein Wunschöl oder OEM-Filter bereits besorgt? Wir verbauen mitgebrachte Teile sauber und fair zum Arbeitslohn-Festpreis.</p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        </div>
+                        <h3>Faire &amp; transparente Preise</h3>
+                        <p>Persönlicher Service im Raum Landshut und direkte Absprache vorab — auch bei größeren Reparaturen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             5. KONTAKT & KANÄLE (INTEGRIERTER SOCIAL HUB)
+             ===================================================================== -->
+        <section class="section" id="kontakt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">
+                        <svg class="svg-stroke" viewBox="0 0 24 24" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1-18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Raum Landshut · Termine nach Vereinbarung
+                    </div>
+                    <h2 class="section-title">Direkt Kontakt aufnehmen</h2>
+                    <p class="section-sub">Alle offiziellen Kanäle von LA Motors für schnelle Terminabsprache per WhatsApp, Instagram DM, TikTok oder Telefon.</p>
+                </div>
+
+                <div class="channels-grid">
+                    <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20ben%C3%B6tige%20einen%20Termin%20f%C3%BCr%20Service%20%2F%20Reparatur." class="channel-card wa" target="_blank" rel="noopener">
+                        <div class="channel-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">WhatsApp Terminanfrage</div>
+                            <div class="channel-sub">+49 176 72201514 · Direkte Antwort</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/la_motors_landshut/" class="channel-card ig" target="_blank" rel="noopener">
+                        <div class="channel-icon">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">Instagram (@la_motors_landshut)</div>
+                            <div class="channel-sub">Anfragen per DM, Werkstatt-Einblicke &amp; Stories</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@la_motorss?_r=1&amp;_t=ZG-9ArXKbK0Mm9" class="channel-card tt" target="_blank" rel="noopener">
+                        <div class="channel-icon">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="24" height="24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">TikTok (@la_motorss)</div>
+                            <div class="channel-sub">Schrauber-Clips, BMW E91 Projekte &amp; Diagnose</div>
+                        </div>
+                    </a>
+
+                    <a href="tel:+4917672201514" class="channel-card">
+                        <div class="channel-icon">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="24" height="24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">Telefon (+49 176 72201514)</div>
+                            <div class="channel-sub">Termine nach persönlicher Vereinbarung</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.latuning.de/" class="channel-card partner">
+                        <div class="channel-icon">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="24" height="24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">Partner: LA Tuning</div>
+                            <div class="channel-sub">Chiptuning &amp; Kennfeldoptimierung in Adlkofen/Landshut</div>
+                        </div>
+                    </a>
+
+                    <button type="button" class="channel-card" id="btnSharePage" style="cursor:pointer;text-align:left;width:100%;">
+                        <div class="channel-icon">
+                            <svg class="svg-stroke" viewBox="0 0 24 24" width="24" height="24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                        </div>
+                        <div>
+                            <div class="channel-title">LA Motors weiterempfehlen</div>
+                            <div class="channel-sub">Link direkt mit Freunden oder BMW-Fahrern teilen</div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="lamotors/assets/la_motors_logo.png" alt="LA Motors Logo">
+                    <p>Automotive Service &amp; Diagnostics im Raum Landshut. Termine nach Vereinbarung.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#scrollytelling">Werkstatt-Tour</a>
+                    <a href="#angebote">Eröffnungsangebote</a>
+                    <a href="#preisliste">Preisliste</a>
+                    <a href="impressum.html">Impressum (§ 5 DDG)</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <div>&copy; 2026 LA Motors · Raum Landshut. Alle Rechte vorbehalten.</div>
+                <div style="margin-top:6px;">
+                    <strong>Preishinweis &amp; Umsatzsteuer:</strong> Alle Preisangaben beziehen sich ausschließlich auf reine Arbeitsleistungen; Material- und Ersatzteilkosten werden separat berechnet oder können vom Kunden mitgebracht werden. Gemäß § 19 Abs. 1 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer berechnet und nicht gesondert ausgewiesen.
+                </div>
+                <div style="margin-top:6px;">
+                    <strong>Markenrechtlicher Hinweis (§ 23 MarkenG):</strong> Die Nennung von Marken-, Baureihen- und Modellbezeichnungen (z.&nbsp;B. BMW, E90, E91, E92, F-/G-Serie) erfolgt ausschließlich zur sachgerechten Beschreibung der Kompatibilität unserer Reparatur-, Wartungs- und Codierleistungen. Es besteht keinerlei gesellschaftliche, wirtschaftliche oder vertragliche Verbindung zur BMW AG oder anderen Fahrzeugherstellern.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toastNotice">Link in die Zwischenablage kopiert!</div>
+
     <script>
-        (function() {
-            var btnShare = document.getElementById('btnShare');
-            var toast = document.getElementById('toastNotice');
+    (function() {
+        'use strict';
 
-            function showToast(msg) {
-                if (msg) toast.textContent = msg;
-                toast.classList.add('show');
-                setTimeout(function() {
-                    toast.classList.remove('show');
-                }, 2500);
-            }
+        // =====================================================================
+        // 1. HARDWARE-ACCELERATED SCROLLYTELLING FRAME ENGINE (180 FRAMES)
+        // =====================================================================
+        var TOTAL_FRAMES = 180;
+        var ASSET_PREFIX = 'lamotors/assets/frames/f_';
+        var canvas = document.getElementById('scrollyCanvas');
+        var ctx = canvas.getContext('2d', { alpha: false });
+        var wrapper = document.getElementById('scrollytelling');
+        var poster = document.getElementById('scrollyPoster');
+        var loaderPill = document.getElementById('loaderPill');
+        var loaderText = document.getElementById('loaderText');
+        var progressFill = document.getElementById('progressFill');
+        var frameCounter = document.getElementById('frameCounter');
+        var scrollCue = document.getElementById('scrollCue');
+        var beats = Array.prototype.slice.call(document.querySelectorAll('.story-beat'));
+        var chapterPills = Array.prototype.slice.call(document.querySelectorAll('.chapter-pill'));
+        var btnAutoPlay = document.getElementById('btnAutoPlay');
+        var playBtnText = document.getElementById('playBtnText');
+        var playIcon = document.getElementById('playIcon');
 
-            if (btnShare) {
-                btnShare.addEventListener('click', function() {
-                    var shareData = {
-                        title: 'LA Motors | Offizielle Links',
-                        text: 'Finde alle Links von LA Motors auf einen Blick (WhatsApp, Instagram & TikTok):',
-                        url: window.location.href
-                    };
+        var frames = new Array(TOTAL_FRAMES);
+        var loadedCount = 0;
+        var currentFrame = 0;
+        var targetFrame = 0;
+        var lastDrawnIndex = -1;
+        var isAutoPlaying = false;
+        var lastTs = performance.now();
 
-                    if (navigator.share && navigator.canShare && navigator.canShare(shareData)) {
-                        navigator.share(shareData).catch(function(err) {
-                            if (err.name !== 'AbortError') copyToClipboard();
-                        });
-                    } else {
-                        copyToClipboard();
-                    }
-                });
-            }
+        function pad4(n) {
+            var s = String(n);
+            while (s.length < 4) s = '0' + s;
+            return s;
+        }
 
-            function copyToClipboard() {
-                var url = window.location.href;
-                if (navigator.clipboard && navigator.clipboard.writeText) {
-                    navigator.clipboard.writeText(url).then(function() {
-                        showToast('✓ Link kopiert!');
-                    }).catch(function() {
-                        fallbackCopy(url);
-                    });
+        // Priority Key-Strided Frame Loader:
+        // 1) Frame 1 immediately
+        // 2) Every 12th keyframe across entire story so scrubbing works anywhere instantly
+        // 3) Remaining in-between frames in concurrent waves of 6!
+        var loadQueue = [];
+        loadQueue.push(0);
+        for (var k = 12; k < TOTAL_FRAMES; k += 12) loadQueue.push(k);
+        for (var m = 1; m < TOTAL_FRAMES; m++) {
+            if (m % 12 !== 0) loadQueue.push(m);
+        }
+
+        function loadSingleFrame(idx, onDone) {
+            var img = new Image();
+            img.decoding = 'async';
+            img.onload = function() {
+                frames[idx] = img;
+                loadedCount++;
+                if (idx === 0 && lastDrawnIndex === -1) {
+                    drawFrameToCanvas(0);
+                    if (poster) poster.style.opacity = '0';
+                }
+                if (loadedCount <= 25) {
+                    loaderText.textContent = '3D-Werkstatt wird geladen (' + Math.round((loadedCount / TOTAL_FRAMES) * 100) + ' %)';
+                } else if (loadedCount < TOTAL_FRAMES) {
+                    loaderText.textContent = 'Streaming Frames (' + Math.round((loadedCount / TOTAL_FRAMES) * 100) + ' %)';
                 } else {
-                    fallbackCopy(url);
+                    loaderPill.classList.add('ready');
+                }
+                if (onDone) onDone();
+            };
+            img.onerror = function() {
+                if (onDone) onDone();
+            };
+            img.src = ASSET_PREFIX + pad4(idx + 1) + '.webp';
+        }
+
+        // Launch 6 parallel image workers
+        var queuePtr = 0;
+        function pumpWorker() {
+            if (queuePtr >= loadQueue.length) return;
+            var nextIdx = loadQueue[queuePtr++];
+            loadSingleFrame(nextIdx, pumpWorker);
+        }
+        // Load frame 0 first immediately, then spawn parallel workers
+        loadSingleFrame(0, function() {
+            queuePtr = 1;
+            for (var w = 0; w < 6; w++) pumpWorker();
+        });
+
+        function resizeCanvas() {
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            var w = window.innerWidth;
+            var h = window.innerHeight;
+            canvas.width = Math.round(w * dpr);
+            canvas.height = Math.round(h * dpr);
+            lastDrawnIndex = -1;
+            drawFrameToCanvas(Math.round(currentFrame));
+        }
+        window.addEventListener('resize', resizeCanvas);
+
+        function findNearestLoaded(idx) {
+            if (frames[idx]) return frames[idx];
+            for (var offset = 1; offset < TOTAL_FRAMES; offset++) {
+                if (idx - offset >= 0 && frames[idx - offset]) return frames[idx - offset];
+                if (idx + offset < TOTAL_FRAMES && frames[idx + offset]) return frames[idx + offset];
+            }
+            return null;
+        }
+
+        function drawFrameToCanvas(idx) {
+            var clamped = Math.max(0, Math.min(TOTAL_FRAMES - 1, idx));
+            var img = findNearestLoaded(clamped);
+            if (!img || !img.naturalWidth) return;
+
+            var cw = canvas.width;
+            var ch = canvas.height;
+            var iw = img.naturalWidth;
+            var ih = img.naturalHeight;
+
+            // Smart Responsive Focal Cover:
+            // Desktop uses classic object-fit: cover; Mobile portrait balances horizontal center slightly tighter!
+            var isPortrait = ch > cw;
+            var scale = Math.max(cw / iw, ch / ih);
+            if (isPortrait) {
+                // In portrait mode, zoom cleanly so engine bay & BMW E91 face remain prominently readable
+                scale = Math.max(cw / (iw * 0.72), ch / ih);
+            }
+            var drawW = iw * scale;
+            var drawH = ih * scale;
+            var dx = (cw - drawW) * 0.5;
+            var dy = (ch - drawH) * 0.5;
+
+            ctx.fillStyle = '#050507';
+            ctx.fillRect(0, 0, cw, ch);
+            ctx.drawImage(img, dx, dy, drawW, drawH);
+            lastDrawnIndex = clamped;
+        }
+
+        function computeScrollProgress() {
+            var rect = wrapper.getBoundingClientRect();
+            var scrollable = wrapper.offsetHeight - window.innerHeight;
+            if (scrollable <= 0) return 0;
+            var p = -rect.top / scrollable;
+            return Math.max(0, Math.min(1, p));
+        }
+
+        function updateUIForProgress(p, frameIdx) {
+            progressFill.style.width = (p * 100).toFixed(1) + '%';
+            var dispNum = Math.max(1, Math.min(TOTAL_FRAMES, Math.round(frameIdx) + 1));
+            frameCounter.textContent = 'FRM ' + String(dispNum).padStart(3, '0') + '/' + TOTAL_FRAMES;
+
+            if (p > 0.025) {
+                scrollCue.classList.add('hidden');
+            } else {
+                scrollCue.classList.remove('hidden');
+            }
+
+            for (var i = 0; i < beats.length; i++) {
+                var b = beats[i];
+                var s = parseFloat(b.getAttribute('data-start'));
+                var e = parseFloat(b.getAttribute('data-end'));
+                if (p >= s && p < e) {
+                    b.classList.add('active');
+                } else {
+                    b.classList.remove('active');
                 }
             }
 
-            function fallbackCopy(text) {
-                var textArea = document.createElement('textarea');
-                textArea.value = text;
-                textArea.style.position = 'fixed';
-                textArea.style.left = '-9999px';
-                document.body.appendChild(textArea);
-                textArea.focus();
-                textArea.select();
-                try {
-                    document.execCommand('copy');
-                    showToast('✓ Link kopiert!');
-                } catch (err) {
-                    showToast('latuning.de/lamotors');
-                }
-                document.body.removeChild(textArea);
+            // Highlight matching chapter pill
+            var activePill = 0;
+            if (p >= 0.83) activePill = 4;
+            else if (p >= 0.59) activePill = 3;
+            else if (p >= 0.41) activePill = 2;
+            else if (p >= 0.19) activePill = 1;
+            for (var j = 0; j < chapterPills.length; j++) {
+                if (j === activePill) chapterPills[j].classList.add('active');
+                else chapterPills[j].classList.remove('active');
             }
-        })();
+        }
+
+        function scrollToProgress(targetP) {
+            var scrollable = wrapper.offsetHeight - window.innerHeight;
+            var absTop = wrapper.offsetTop + targetP * scrollable;
+            window.scrollTo({ top: absTop, behavior: 'smooth' });
+        }
+
+        chapterPills.forEach(function(pill) {
+            pill.addEventListener('click', function() {
+                setAutoPlay(false);
+                var p = parseFloat(pill.getAttribute('data-progress'));
+                scrollToProgress(p);
+            });
+        });
+
+        function setAutoPlay(enable) {
+            isAutoPlaying = enable;
+            if (enable) {
+                btnAutoPlay.classList.add('playing');
+                playBtnText.textContent = 'Pause';
+                playIcon.innerHTML = '<rect x="6" y="4" width="4" height="16" fill="currentColor"/><rect x="14" y="4" width="4" height="16" fill="currentColor"/>';
+            } else {
+                btnAutoPlay.classList.remove('playing');
+                playBtnText.textContent = 'Play';
+                playIcon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>';
+            }
+        }
+
+        btnAutoPlay.addEventListener('click', function() {
+            if (!isAutoPlaying) {
+                var curP = computeScrollProgress();
+                if (curP >= 0.98) {
+                    window.scrollTo({ top: wrapper.offsetTop, behavior: 'auto' });
+                }
+            }
+            setAutoPlay(!isAutoPlaying);
+        });
+
+        // Cancel auto-play gracefully if user manually touches/wheels
+        window.addEventListener('wheel', function() { if (isAutoPlaying) setAutoPlay(false); }, { passive: true });
+        window.addEventListener('touchstart', function(e) {
+            if (isAutoPlaying && !e.target.closest('.cinema-hud')) setAutoPlay(false);
+        }, { passive: true });
+
+        function tick(now) {
+            var dt = Math.min(0.05, (now - lastTs) / 1000);
+            lastTs = now;
+
+            if (isAutoPlaying) {
+                var scrollable = wrapper.offsetHeight - window.innerHeight;
+                var curP = computeScrollProgress();
+                var nextP = curP + dt * 0.085; // ~11.5 seconds silky auto showcase
+                if (nextP >= 1.0) {
+                    nextP = 1.0;
+                    setAutoPlay(false);
+                }
+                window.scrollTo({ top: wrapper.offsetTop + nextP * scrollable, behavior: 'instant' });
+            }
+
+            var p = computeScrollProgress();
+            targetFrame = p * (TOTAL_FRAMES - 1);
+
+            // Exponential frame damping for silky-smooth wheel & touch inertia!
+            var alpha = 1.0 - Math.exp(-16.0 * dt);
+            currentFrame += (targetFrame - currentFrame) * alpha;
+            if (Math.abs(targetFrame - currentFrame) < 0.04) currentFrame = targetFrame;
+
+            var rounded = Math.round(currentFrame);
+            if (rounded !== lastDrawnIndex) {
+                drawFrameToCanvas(rounded);
+            }
+            updateUIForProgress(p, currentFrame);
+
+            requestAnimationFrame(tick);
+        }
+
+        resizeCanvas();
+        requestAnimationFrame(tick);
+
+        // =====================================================================
+        // 2. NAVBAR SCROLL & MOBILE MENU
+        // =====================================================================
+        var navbar = document.getElementById('navbar');
+        var navToggle = document.getElementById('navToggle');
+        var navLinks = document.getElementById('navLinks');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 40) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        }, { passive: true });
+
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('open');
+            });
+            navLinks.querySelectorAll('a').forEach(function(a) {
+                a.addEventListener('click', function() {
+                    navLinks.classList.remove('open');
+                });
+            });
+        }
+
+        // =====================================================================
+        // 3. INTERACTIVE PREISLISTE & WHATSAPP ANFRAGE-KONFIGURATOR
+        // =====================================================================
+        var selectedServices = {};
+        var partsOption = 'Eigene Ersatzteile mitbringen (willkommen)';
+        var serviceRows = document.querySelectorAll('.service-row');
+        var offerBtns = document.querySelectorAll('.offer-btn');
+        var selectedBox = document.getElementById('selectedListBox');
+        var totalEl = document.getElementById('summaryTotal');
+        var waBtn = document.getElementById('btnSendWa');
+        var vehicleInput = document.getElementById('vehicleInput');
+        var notesInput = document.getElementById('notesInput');
+        var partsBtns = document.querySelectorAll('.parts-btn');
+        var toast = document.getElementById('toastNotice');
+
+        function showToast(msg) {
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(function() { toast.classList.remove('show'); }, 2400);
+        }
+
+        function renderSummary() {
+            var keys = Object.keys(selectedServices);
+            if (keys.length === 0) {
+                selectedBox.innerHTML = '<div class="selected-empty">Wähle links Leistungen oder oben ein Eröffnungsangebot aus.</div>';
+                totalEl.textContent = 'ab 0 €';
+            } else {
+                var sum = 0;
+                var html = '';
+                keys.forEach(function(k) {
+                    var price = selectedServices[k];
+                    sum += price;
+                    html += '<div class="selected-chip-row"><span>' + k + '</span><strong style="color:#ffb74d;">ab ' + price + ' €</strong></div>';
+                });
+                selectedBox.innerHTML = html;
+                totalEl.textContent = 'ab ' + sum + ' €';
+            }
+
+            // Build dynamic WhatsApp text
+            var lines = ['Hallo LA Motors, ich möchte gerne einen Termin anfragen:'];
+            var car = vehicleInput.value.trim();
+            if (car) lines.push('Fahrzeug: ' + car);
+            if (keys.length > 0) {
+                lines.push('Gewünschte Leistungen:');
+                var tot = 0;
+                keys.forEach(function(k) {
+                    lines.push('- ' + k + ' (ab ' + selectedServices[k] + ' €)');
+                    tot += selectedServices[k];
+                });
+                lines.push('Richtwert Arbeitsleistung: ab ' + tot + ' €');
+            }
+            lines.push('Teile: ' + partsOption);
+            var note = notesInput.value.trim();
+            if (note) lines.push('Hinweis: ' + note);
+            waBtn.href = 'https://wa.me/4917672201514?text=' + encodeURIComponent(lines.join('\n'));
+        }
+
+        serviceRows.forEach(function(row) {
+            row.addEventListener('click', function() {
+                var name = row.getAttribute('data-name');
+                var promoAttr = row.getAttribute('data-promo');
+                var price = promoAttr ? parseInt(promoAttr, 10) : parseInt(row.getAttribute('data-price'), 10);
+                var label = promoAttr ? (name + ' (Eröffnungsangebot)') : name;
+                if (selectedServices[label]) {
+                    delete selectedServices[label];
+                    row.classList.remove('selected');
+                } else {
+                    selectedServices[label] = price;
+                    row.classList.add('selected');
+                }
+                renderSummary();
+            });
+        });
+
+        offerBtns.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var name = btn.getAttribute('data-select-service');
+                var price = parseInt(btn.getAttribute('data-price'), 10);
+                selectedServices[name] = price;
+                renderSummary();
+                showToast('Eröffnungsangebot hinzugefügt!');
+                document.getElementById('konfigurator').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        });
+
+        partsBtns.forEach(function(pb) {
+            pb.addEventListener('click', function() {
+                partsBtns.forEach(function(b) { b.classList.remove('active'); });
+                pb.classList.add('active');
+                partsOption = pb.getAttribute('data-parts');
+                renderSummary();
+            });
+        });
+
+        vehicleInput.addEventListener('input', renderSummary);
+        notesInput.addEventListener('input', renderSummary);
+        renderSummary();
+
+        // Share button
+        var btnShare = document.getElementById('btnSharePage');
+        if (btnShare) {
+            btnShare.addEventListener('click', function() {
+                var shareData = {
+                    title: 'LA Motors | Kfz-Service & BMW-Spezialist Raum Landshut',
+                    text: 'Schau dir LA Motors an – Werkstatt-Tour, Eröffnungsangebote & Service-Rechner:',
+                    url: window.location.href
+                };
+                if (navigator.share && navigator.canShare && navigator.canShare(shareData)) {
+                    navigator.share(shareData).catch(function() {});
+                } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(window.location.href).then(function() {
+                        showToast('Link in Zwischenablage kopiert!');
+                    });
+                }
+            });
+        }
+    })();
     </script>
 </body>
 </html>
