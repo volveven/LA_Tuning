@@ -293,12 +293,12 @@
         }
 
         /* ---------------------------------------------------------------------
-           2. HERO & CINEMATIC 280-FRAME SCROLLYTELLING STAGE
+           2. HERO & CINEMATIC 150-FRAME SCROLLYTELLING STAGE (ONLY "SCROLLEN")
            --------------------------------------------------------------------- */
         .scrolly-wrapper {
             position: relative;
             width: 100%;
-            height: 740vh; /* Generous smooth scrubbing travel across 280 frames */
+            height: 560vh; /* Smooth cinematic scrubbing travel across 150 frames */
             background: var(--bg);
         }
 
@@ -343,201 +343,16 @@
                 linear-gradient(180deg, rgba(6, 6, 9, 0.42) 0%, transparent 14%, transparent 82%, rgba(6, 6, 9, 0.72) 100%);
         }
 
-        /* Subtle Top Frame Preload Bar */
-        .sequence-loader-pill {
-            position: absolute;
-            top: 84px;
-            right: 24px;
-            z-index: 6;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 12px;
-            border-radius: 999px;
-            background: rgba(12, 12, 18, 0.82);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            backdrop-filter: blur(12px);
-            font-size: 0.72rem;
-            font-weight: 600;
-            color: var(--gray-light);
-            transition: opacity 0.5s ease, transform 0.5s ease;
-        }
-
-        .sequence-loader-pill.ready {
-            opacity: 0;
-            transform: translateY(-6px);
-            pointer-events: none;
-        }
-
-        /* Ultra-Minimal Micro-Caption Pill above HUD (No large overlays!) */
-        .micro-caption-wrap {
-            position: absolute;
-            left: 50%;
-            bottom: 84px;
-            transform: translateX(-50%);
-            width: min(1192px, calc(100% - 32px));
-            z-index: 6;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            pointer-events: none;
-        }
-
-        .micro-caption-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 5px 12px;
-            border-radius: 999px;
-            background: rgba(8, 8, 12, 0.62);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            font-family: var(--font-heading);
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--gray-light);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-        }
-
-        /* Scrollytelling Bottom Cinema Control Deck */
-        .cinema-hud {
-            position: absolute;
-            left: 50%;
-            bottom: 20px;
-            transform: translateX(-50%);
-            width: min(1192px, calc(100% - 32px));
-            z-index: 8;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 14px;
-            padding: 10px 14px;
-            background: rgba(10, 10, 15, 0.85);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 14px;
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.85);
-        }
-
-        .play-toggle-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            padding: 8px 14px;
-            border-radius: 9px;
-            border: 1px solid var(--border-red);
-            background: rgba(227, 30, 36, 0.18);
-            color: var(--white);
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 0.86rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            flex-shrink: 0;
-        }
-
-        .play-toggle-btn:hover,
-        .play-toggle-btn.playing {
-            background: var(--red);
-            box-shadow: 0 0 18px var(--red-glow);
-        }
-
-        .chapter-pills {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            overflow-x: auto;
-            scrollbar-width: none;
-            flex: 1;
-            min-width: 0;
-            justify-content: center;
-        }
-
-        .chapter-pills::-webkit-scrollbar {
-            display: none;
-        }
-
-        .chapter-pill {
-            padding: 6px 11px;
-            border-radius: 8px;
-            background: transparent;
-            border: 1px solid transparent;
-            color: var(--gray);
-            font-family: var(--font-heading);
-            font-size: 0.82rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: all 0.2s ease;
-        }
-
-        .chapter-pill:hover {
-            color: var(--white);
-            background: rgba(255, 255, 255, 0.06);
-        }
-
-        .chapter-pill.active {
-            color: var(--white);
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(227, 30, 36, 0.65);
-        }
-
-        .hud-progress-wrap {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-shrink: 0;
-        }
-
-        .hud-frame-counter {
-            font-family: var(--font-heading);
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--gray-light);
-            font-variant-numeric: tabular-nums;
-            letter-spacing: 0.06em;
-            min-width: 72px;
-            text-align: right;
-        }
-
-        .skip-to-prices {
-            padding: 7px 12px;
-            border-radius: 8px;
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid var(--border);
-            color: var(--gray-light);
-            text-decoration: none;
-            font-family: var(--font-heading);
-            font-size: 0.8rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            transition: all 0.2s ease;
-            white-space: nowrap;
-        }
-
-        .skip-to-prices:hover {
-            color: var(--white);
-            border-color: var(--white);
-        }
-
-        .cinema-progress-track {
+        /* Subtle Ultra-Clean 2px Progress Hairline along Bottom Viewport Edge */
+        .scrolly-progress-hairline {
             position: absolute;
             left: 0;
             right: 0;
-            top: 0;
+            bottom: 0;
             height: 2px;
+            z-index: 6;
             background: rgba(255, 255, 255, 0.08);
-            border-radius: 14px 14px 0 0;
-            overflow: hidden;
+            pointer-events: none;
         }
 
         .cinema-progress-fill {
@@ -547,11 +362,11 @@
             box-shadow: 0 0 10px var(--red-light);
         }
 
-        /* Initial Scroll Prompt Indicator */
+        /* Minimal Initial Scroll Prompt ("Scrollen" Only) */
         .scroll-cue {
             position: absolute;
             left: 50%;
-            top: 100px;
+            bottom: 34px;
             transform: translateX(-50%);
             z-index: 6;
             display: inline-flex;
@@ -559,11 +374,14 @@
             gap: 10px;
             padding: 8px 18px;
             border-radius: 999px;
-            background: rgba(12, 12, 18, 0.82);
+            background: rgba(10, 10, 15, 0.76);
             border: 1px solid rgba(255, 255, 255, 0.16);
             backdrop-filter: blur(12px);
-            font-size: 0.8rem;
+            -webkit-backdrop-filter: blur(12px);
+            font-size: 0.82rem;
             font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
             color: var(--white);
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
             transition: opacity 0.35s ease, transform 0.35s ease;
@@ -572,7 +390,7 @@
 
         .scroll-cue.hidden {
             opacity: 0;
-            transform: translateX(-50%) translateY(-10px);
+            transform: translateX(-50%) translateY(8px);
         }
 
         .scroll-wheel-anim {
@@ -998,9 +816,15 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 12px;
             font-size: 0.84rem;
-            padding: 4px 0;
+            padding: 5px 0;
             border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+        }
+
+        .selected-chip-row strong {
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .selected-chip-row:last-child {
@@ -1263,22 +1087,34 @@
 
         @media (max-width: 768px) {
             .container {
-                padding: 0 16px;
+                padding: 0 14px;
+            }
+            .nav-inner {
+                gap: 8px;
             }
             .nav-links {
                 display: none;
             }
-            .nav-brand-motto {
-                font-size: 0.65rem;
+            .nav-brand {
+                gap: 8px;
             }
-            @media (max-width: 440px) {
-                .nav-brand-motto {
-                    display: none;
-                }
+            .nav-brand img {
+                height: 36px;
+            }
+            .nav-brand-code {
+                font-size: 0.90rem;
+            }
+            .nav-brand-motto {
+                font-size: 0.66rem;
+                white-space: nowrap;
+            }
+            .nav-actions {
+                gap: 6px;
+                flex-shrink: 0;
             }
             .nav-actions .btn-whatsapp {
-                padding: 8px 12px;
-                font-size: 0.84rem;
+                padding: 8px 11px;
+                font-size: 0.80rem;
             }
             .nav-toggle {
                 display: inline-flex;
@@ -1309,64 +1145,12 @@
 
             /* Mobile Portrait Scrollytelling Optimization */
             .scrolly-wrapper {
-                height: 640vh;
-            }
-            .micro-caption-wrap {
-                width: calc(100% - 20px);
-                bottom: 108px;
-            }
-            .micro-caption-pill {
-                font-size: 0.72rem;
-                padding: 4px 10px;
-            }
-            .cinema-hud {
-                width: calc(100% - 20px);
-                bottom: 10px;
-                padding: 9px 10px;
-                gap: 8px;
-                flex-wrap: wrap;
-                justify-content: space-between;
-            }
-            .play-toggle-btn {
-                order: 1;
-                padding: 6px 12px;
-                font-size: 0.8rem;
-            }
-            .hud-progress-wrap {
-                order: 2;
-                gap: 8px;
-            }
-            .hud-frame-counter {
-                display: inline-block;
-                font-size: 0.74rem;
-                min-width: auto;
-            }
-            .skip-to-prices {
-                display: inline-block;
-                padding: 5px 10px;
-                font-size: 0.74rem;
-            }
-            .chapter-pills {
-                order: 3;
-                flex: 1 0 100%;
-                width: 100%;
-                justify-content: flex-start;
-                padding-top: 6px;
-                border-top: 1px solid rgba(255, 255, 255, 0.08);
-            }
-            .chapter-pill {
-                font-size: 0.74rem;
-                padding: 5px 9px;
-                flex-shrink: 0;
+                height: 480vh;
             }
             .scroll-cue {
-                top: 84px;
-                font-size: 0.74rem;
-                padding: 6px 14px;
-            }
-            .sequence-loader-pill {
-                top: 122px;
-                right: 12px;
+                bottom: 28px;
+                font-size: 0.78rem;
+                padding: 7px 16px;
             }
 
             .section {
@@ -1425,6 +1209,32 @@
             .footer-legal {
                 text-align: center;
             }
+        @media (max-width: 440px) {
+            .container {
+                padding: 0 12px;
+            }
+            .nav-brand img {
+                height: 34px;
+            }
+            .nav-brand-code {
+                font-size: 0.86rem;
+            }
+            .nav-brand-motto {
+                font-size: clamp(0.50rem, 2.45vw, 0.62rem);
+                letter-spacing: 0.015em;
+            }
+            .nav-actions .btn-whatsapp {
+                width: 38px;
+                height: 38px;
+                padding: 0;
+            }
+            .nav-actions .wa-btn-label {
+                display: none;
+            }
+            .nav-toggle {
+                width: 38px;
+                height: 38px;
+            }
         }
     </style>
 </head>
@@ -1452,9 +1262,9 @@
             </nav>
 
             <div class="nav-actions">
-                <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20mein%20Fahrzeug%20anfragen." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <a href="https://wa.me/4917672201514?text=Hallo%20LA%20Motors%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20mein%20Fahrzeug%20anfragen." class="btn btn-whatsapp" aria-label="WhatsApp Terminanfrage" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                    WhatsApp
+                    <span class="wa-btn-label">WhatsApp</span>
                 </a>
                 <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
                     <svg class="svg-stroke" viewBox="0 0 24 24" width="22" height="22"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -1464,59 +1274,28 @@
     </header>
 
     <!-- =====================================================================
-         1. SCROLLYTELLING CINEMA STAGE (280 RAYTRACED BLENDER FRAMES)
+         1. SCROLLYTELLING CINEMA STAGE (DUAL 150 HD BLENDER FRAMES, ONLY "SCROLLEN")
          ===================================================================== -->
     <main id="top">
         <h1 class="sr-only">LA_MOTORS — Dein Fahrzeug. Unsere Leidenschaft.</h1>
-        <section class="scrolly-wrapper" id="scrollytelling" aria-label="Interaktive BMW E91 Werkstatt-Tour">
+        <section class="scrolly-wrapper" id="scrollytelling" aria-label="Interaktive BMW Werkstatt-Tour">
             <div class="scrolly-sticky">
-                <img src="assets/frames/f_0001.webp" alt="LA Motors BMW E91 Werkstatt" class="scrolly-poster" id="scrollyPoster">
+                <picture id="scrollyPosterPic">
+                    <source id="scrollyPosterMobileSrc" media="(orientation: portrait), (max-width: 768px)" srcset="assets/frames_m/f_0001.webp">
+                    <img src="assets/frames_d/f_0001.webp" alt="LA Motors BMW Werkstatt" class="scrolly-poster" id="scrollyPoster" fetchpriority="high" decoding="sync">
+                </picture>
                 <canvas id="scrollyCanvas"></canvas>
                 <div class="scrolly-vignette"></div>
 
-                <!-- Scroll Prompt Indicator -->
+                <!-- Strictly Minimal Scroll Prompt ("Scrollen" Only) -->
                 <div class="scroll-cue" id="scrollCue">
                     <span class="scroll-wheel-anim"></span>
-                    <span>Scrollen oder Play drücken</span>
+                    <span>Scrollen</span>
                 </div>
 
-                <!-- Preloader Status Badge -->
-                <div class="sequence-loader-pill" id="loaderPill">
-                    <span class="live-dot"></span>
-                    <span id="loaderText">Lade 3D-Werkstatt...</span>
-                </div>
-
-                <!-- Minimal Whisper-Quiet Micro-Caption (unobstructed 3D viewport) -->
-                <div class="micro-caption-wrap">
-                    <div class="micro-caption-pill">
-                        <span class="live-dot"></span>
-                        <span id="microCaptionText">01 · Fahrzeugcheck &amp; Rundumcheck</span>
-                    </div>
-                </div>
-
-                <!-- Interactive Cinema Scrub & Playback HUD -->
-                <div class="cinema-hud">
-                    <div class="cinema-progress-track">
-                        <div class="cinema-progress-fill" id="progressFill"></div>
-                    </div>
-
-                    <button class="play-toggle-btn" id="btnAutoPlay" type="button" title="Video automatisch abspielen / pausieren">
-                        <svg class="svg-stroke" id="playIcon" viewBox="0 0 24 24" width="16" height="16"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/></svg>
-                        <span id="playBtnText">Play</span>
-                    </button>
-
-                    <div class="chapter-pills" id="chapterPills">
-                        <button class="chapter-pill active" data-progress="0.00">01 Rundumcheck</button>
-                        <button class="chapter-pill" data-progress="0.28">02 Ölfilter</button>
-                        <button class="chapter-pill" data-progress="0.54">03 Fehlerspeicher</button>
-                        <button class="chapter-pill" data-progress="0.69">04 Codierung</button>
-                        <button class="chapter-pill" data-progress="0.86">05 Räderwechsel</button>
-                    </div>
-
-                    <div class="hud-progress-wrap">
-                        <span class="hud-frame-counter" id="frameCounter">FRM 001/280</span>
-                        <a href="#angebote" class="skip-to-prices">Preise &darr;</a>
-                    </div>
+                <!-- Whisper-Thin 2px Scroll Progress Edge Hairline -->
+                <div class="scrolly-progress-hairline">
+                    <div class="cinema-progress-fill" id="progressFill"></div>
                 </div>
             </div>
         </section>
@@ -1990,32 +1769,25 @@
         'use strict';
 
         // =====================================================================
-        // 1. HARDWARE-ACCELERATED SCROLLYTELLING FRAME ENGINE (280 FRAMES)
+        // 1. HARDWARE-ACCELERATED DUAL SCROLLYTELLING ENGINE (150 HD FRAMES)
         // =====================================================================
-        var TOTAL_FRAMES = 280;
-        var ASSET_PREFIX = 'assets/frames/f_';
+        var TOTAL_FRAMES = 150;
+        var currentPortraitMode = (window.innerHeight > window.innerWidth || window.innerWidth <= 768);
+        var ASSET_PREFIX = currentPortraitMode ? 'assets/frames_m/f_' : 'assets/frames_d/f_';
         var canvas = document.getElementById('scrollyCanvas');
         var ctx = canvas.getContext('2d', { alpha: false });
         var wrapper = document.getElementById('scrollytelling');
         var poster = document.getElementById('scrollyPoster');
-        var loaderPill = document.getElementById('loaderPill');
-        var loaderText = document.getElementById('loaderText');
         var progressFill = document.getElementById('progressFill');
-        var frameCounter = document.getElementById('frameCounter');
         var scrollCue = document.getElementById('scrollCue');
-        var microCaptionText = document.getElementById('microCaptionText');
-        var chapterPills = Array.prototype.slice.call(document.querySelectorAll('.chapter-pill'));
-        var btnAutoPlay = document.getElementById('btnAutoPlay');
-        var playBtnText = document.getElementById('playBtnText');
-        var playIcon = document.getElementById('playIcon');
 
         var frames = new Array(TOTAL_FRAMES);
-        var loadedCount = 0;
         var currentFrame = 0;
         var targetFrame = 0;
         var lastDrawnIndex = -1;
-        var isAutoPlaying = false;
+        var lastDrawnExact = false;
         var lastTs = performance.now();
+        var activeGeneration = 0;
 
         function pad4(n) {
             var s = String(n);
@@ -2023,57 +1795,77 @@
             return s;
         }
 
-        // Priority Key-Strided Frame Loader:
-        // 1) Frame 1 immediately
-        // 2) Every 12th keyframe across entire story so scrubbing works anywhere instantly
-        // 3) Remaining in-between frames in concurrent waves of 6!
+        // Key-Strided Frame Queue: Frame 0 first, every 8th keyframe next, then in-betweens
         var loadQueue = [];
         loadQueue.push(0);
-        for (var k = 12; k < TOTAL_FRAMES; k += 12) loadQueue.push(k);
+        for (var k = 8; k < TOTAL_FRAMES; k += 8) loadQueue.push(k);
         for (var m = 1; m < TOTAL_FRAMES; m++) {
-            if (m % 12 !== 0) loadQueue.push(m);
+            if (m % 8 !== 0) loadQueue.push(m);
         }
 
-        function loadSingleFrame(idx, onDone) {
-            var img = new Image();
-            img.decoding = 'async';
-            img.onload = function() {
-                frames[idx] = img;
-                loadedCount++;
-                if (idx === 0 && lastDrawnIndex === -1) {
-                    drawFrameToCanvas(0);
-                    if (poster) poster.style.opacity = '0';
-                }
-                if (loadedCount <= 25) {
-                    loaderText.textContent = '3D-Werkstatt wird geladen (' + Math.round((loadedCount / TOTAL_FRAMES) * 100) + ' %)';
-                } else if (loadedCount < TOTAL_FRAMES) {
-                    loaderText.textContent = 'Streaming Frames (' + Math.round((loadedCount / TOTAL_FRAMES) * 100) + ' %)';
-                } else {
-                    loaderPill.classList.add('ready');
-                }
-                if (onDone) onDone();
-            };
-            img.onerror = function() {
-                if (onDone) onDone();
-            };
-            img.src = ASSET_PREFIX + pad4(idx + 1) + '.webp';
+        function startFrameStreaming() {
+            activeGeneration++;
+            var gen = activeGeneration;
+            frames = new Array(TOTAL_FRAMES);
+            var prefix = ASSET_PREFIX;
+            var queuePtr = 0;
+
+            function loadSingleFrame(idx, onDone, retryCount) {
+                var attempt = retryCount || 0;
+                var img = new Image();
+                img.decoding = 'async';
+                img.onload = function() {
+                    if (gen !== activeGeneration) return;
+                    frames[idx] = img;
+                    var curRounded = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentFrame)));
+                    if (idx === 0 && (lastDrawnIndex === -1 || lastDrawnIndex === 0)) {
+                        drawFrameToCanvas(0);
+                        if (poster) poster.style.opacity = '0';
+                    } else if (idx === curRounded || (!lastDrawnExact && Math.abs(idx - curRounded) <= 6)) {
+                        drawFrameToCanvas(curRounded);
+                    }
+                    if (onDone) onDone();
+                };
+                img.onerror = function() {
+                    if (gen !== activeGeneration) return;
+                    if (attempt < 2) {
+                        setTimeout(function() { loadSingleFrame(idx, onDone, attempt + 1); }, 180);
+                    } else if (onDone) {
+                        onDone();
+                    }
+                };
+                img.src = prefix + pad4(idx + 1) + '.webp';
+            }
+
+            function pumpWorker() {
+                if (gen !== activeGeneration || queuePtr >= loadQueue.length) return;
+                var nextIdx = loadQueue[queuePtr++];
+                loadSingleFrame(nextIdx, pumpWorker, 0);
+            }
+
+            loadSingleFrame(0, function() {
+                queuePtr = 1;
+                var workers = currentPortraitMode ? 4 : 6;
+                for (var w = 0; w < workers; w++) pumpWorker();
+            }, 0);
         }
 
-        // Launch 6 parallel image workers
-        var queuePtr = 0;
-        function pumpWorker() {
-            if (queuePtr >= loadQueue.length) return;
-            var nextIdx = loadQueue[queuePtr++];
-            loadSingleFrame(nextIdx, pumpWorker);
-        }
-        // Load frame 0 first immediately, then spawn parallel workers
-        loadSingleFrame(0, function() {
-            queuePtr = 1;
-            for (var w = 0; w < 6; w++) pumpWorker();
-        });
+        startFrameStreaming();
 
         function resizeCanvas() {
-            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            var nowPortrait = (window.innerHeight > window.innerWidth || window.innerWidth <= 768);
+            if (nowPortrait !== currentPortraitMode) {
+                currentPortraitMode = nowPortrait;
+                ASSET_PREFIX = currentPortraitMode ? 'assets/frames_m/f_' : 'assets/frames_d/f_';
+                if (poster) {
+                    var pm = document.getElementById('scrollyPosterMobileSrc');
+                    if (pm) pm.srcset = ASSET_PREFIX + '0001.webp';
+                    poster.src = ASSET_PREFIX + '0001.webp';
+                    poster.style.opacity = '1';
+                }
+                startFrameStreaming();
+            }
+            var dpr = Math.min(window.devicePixelRatio || 1, 3);
             var w = window.innerWidth;
             var h = window.innerHeight;
             canvas.width = Math.round(w * dpr);
@@ -2102,14 +1894,8 @@
             var iw = img.naturalWidth;
             var ih = img.naturalHeight;
 
-            // Smart Responsive Focal Cover:
-            // Desktop uses classic object-fit: cover; Mobile portrait balances horizontal center slightly tighter!
-            var isPortrait = ch > cw;
+            // Pure Native Cover Scaling (`1080x1920 frames_m on Portrait, 1920x1080 frames_d on Desktop!`)
             var scale = Math.max(cw / iw, ch / ih);
-            if (isPortrait) {
-                // In portrait mode, zoom cleanly so engine bay & BMW E91 face remain prominently readable
-                scale = Math.max(cw / (iw * 0.72), ch / ih);
-            }
             var drawW = iw * scale;
             var drawH = ih * scale;
             var dx = (cw - drawW) * 0.5;
@@ -2119,6 +1905,7 @@
             ctx.fillRect(0, 0, cw, ch);
             ctx.drawImage(img, dx, dy, drawW, drawH);
             lastDrawnIndex = clamped;
+            lastDrawnExact = Boolean(frames[clamped]);
         }
 
         function computeScrollProgress() {
@@ -2129,97 +1916,17 @@
             return Math.max(0, Math.min(1, p));
         }
 
-        function updateUIForProgress(p, frameIdx) {
-            progressFill.style.width = (p * 100).toFixed(1) + '%';
-            var dispNum = Math.max(1, Math.min(TOTAL_FRAMES, Math.round(frameIdx) + 1));
-            frameCounter.textContent = 'FRM ' + String(dispNum).padStart(3, '0') + '/' + TOTAL_FRAMES;
-
-            if (p > 0.025) {
-                scrollCue.classList.add('hidden');
-            } else {
-                scrollCue.classList.remove('hidden');
-            }
-
-            var microCaptions = [
-                '01 · Fahrzeugcheck & Rundumcheck',
-                '02 · Wartung & Ölfilterwechsel',
-                '03 · Innenraum · OBD-II Fehlerspeicher auslesen',
-                '04 · BMW-Codierung & Service-Reset',
-                '05 · Hebebühne & Räderwechsel'
-            ];
-
-            var activePill = 0;
-            if (p >= 0.74) activePill = 4;
-            else if (p >= 0.65) activePill = 3;
-            else if (p >= 0.42) activePill = 2;
-            else if (p >= 0.17) activePill = 1;
-
-            if (microCaptionText) {
-                microCaptionText.textContent = microCaptions[activePill];
-            }
-            for (var j = 0; j < chapterPills.length; j++) {
-                if (j === activePill) chapterPills[j].classList.add('active');
-                else chapterPills[j].classList.remove('active');
+        function updateUIForProgress(p) {
+            if (progressFill) progressFill.style.width = (p * 100).toFixed(1) + '%';
+            if (scrollCue) {
+                if (p > 0.025) scrollCue.classList.add('hidden');
+                else scrollCue.classList.remove('hidden');
             }
         }
-
-        function scrollToProgress(targetP) {
-            var scrollable = wrapper.offsetHeight - window.innerHeight;
-            var absTop = wrapper.offsetTop + targetP * scrollable;
-            window.scrollTo({ top: absTop, behavior: 'smooth' });
-        }
-
-        chapterPills.forEach(function(pill) {
-            pill.addEventListener('click', function() {
-                setAutoPlay(false);
-                var p = parseFloat(pill.getAttribute('data-progress'));
-                scrollToProgress(p);
-            });
-        });
-
-        function setAutoPlay(enable) {
-            isAutoPlaying = enable;
-            if (enable) {
-                btnAutoPlay.classList.add('playing');
-                playBtnText.textContent = 'Pause';
-                playIcon.innerHTML = '<rect x="6" y="4" width="4" height="16" fill="currentColor"/><rect x="14" y="4" width="4" height="16" fill="currentColor"/>';
-            } else {
-                btnAutoPlay.classList.remove('playing');
-                playBtnText.textContent = 'Play';
-                playIcon.innerHTML = '<polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>';
-            }
-        }
-
-        btnAutoPlay.addEventListener('click', function() {
-            if (!isAutoPlaying) {
-                var curP = computeScrollProgress();
-                if (curP >= 0.98) {
-                    window.scrollTo({ top: wrapper.offsetTop, behavior: 'auto' });
-                }
-            }
-            setAutoPlay(!isAutoPlaying);
-        });
-
-        // Cancel auto-play gracefully if user manually touches/wheels
-        window.addEventListener('wheel', function() { if (isAutoPlaying) setAutoPlay(false); }, { passive: true });
-        window.addEventListener('touchstart', function(e) {
-            if (isAutoPlaying && !e.target.closest('.cinema-hud')) setAutoPlay(false);
-        }, { passive: true });
 
         function tick(now) {
             var dt = Math.min(0.05, (now - lastTs) / 1000);
             lastTs = now;
-
-            if (isAutoPlaying) {
-                var scrollable = wrapper.offsetHeight - window.innerHeight;
-                var curP = computeScrollProgress();
-                var nextP = curP + dt * 0.062; // ~16 seconds silky full 280-frame showcase
-                if (nextP >= 1.0) {
-                    nextP = 1.0;
-                    setAutoPlay(false);
-                }
-                window.scrollTo({ top: wrapper.offsetTop + nextP * scrollable, behavior: 'instant' });
-            }
 
             var p = computeScrollProgress();
             targetFrame = p * (TOTAL_FRAMES - 1);
@@ -2233,7 +1940,7 @@
             if (rounded !== lastDrawnIndex) {
                 drawFrameToCanvas(rounded);
             }
-            updateUIForProgress(p, currentFrame);
+            updateUIForProgress(p);
 
             requestAnimationFrame(tick);
         }
